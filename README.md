@@ -4,7 +4,7 @@
 
 ---
 
-> **The current paper is Version 4** (all versions: [10.5281/zenodo.21272958](https://doi.org/10.5281/zenodo.21272958)). It **withdraws two claims** made in Versions 2 and 3, and answers the question they left open with a new controlled experiment. Neither withdrawal was caught by anything in this repository; both were put to the author by a researcher who works on PING. See `RELEASE_NOTES_v4.0.md`.
+> **The current paper is Version 5** (all versions: [10.5281/zenodo.21272958](https://doi.org/10.5281/zenodo.21272958)). It **withdraws two claims** made in Versions 2 and 3, and answers the question they left open with a new controlled experiment. Neither withdrawal was caught by anything in this repository; both were put to the author by a researcher who works on PING. See `RELEASE_NOTES_v4.0.md`.
 >
 > ## ⚠️ Version 1 of this work reached a conclusion that Version 2 reverses.
 >
