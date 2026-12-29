@@ -14,7 +14,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ARGV = sys.argv[1:]
 sys.argv = [sys.argv[0]]
 sys.path.insert(0, HERE)
-sys.path.insert(0, os.path.join(HERE, "..", "github_upload", "v2"))
+sys.path.insert(0, next(p for p in (os.path.join(HERE, "..", "v2"), os.path.join(HERE, "..", "github_upload", "v2"))
+                        if os.path.isdir(p)))
 import followup_runs as F          # noqa: E402
 import spectral_null as S          # noqa: E402
 

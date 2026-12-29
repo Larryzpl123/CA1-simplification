@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-followup_runs.py -- the post-application-season runs from the 2026-12-10 triage
-(combined_review_triage_2026-12-05.md, CA1 section). Peilin (Larry) Zhong
+followup_runs.py -- the December 2026 follow-up runs for Version 6 of the paper.
+Peilin Larry Zhong
 
 This file does NOT edit the archived v4.0 code. It imports ca1_v2.py and
-spectral_null.py from ../github_upload/v2/ unchanged and refuses to run if their
+spectral_null.py from ../v2/ unchanged and refuses to run if their
 hashes differ from the archived fingerprints, so every number it prints is
 produced by the same model and statistic as the published log.
 
@@ -53,8 +53,8 @@ THE RULES
   PREREG_knockout_C9_2026-12-11.md. The ping jobs only produce data; analyze
   is the only place the rules are applied.
 
-Run (from this folder, inside .venv-ca1): see the chat for the exact order;
-the pre-registration (section B) fixes it.
+Run from this folder. The order is in the README at the top of the repository;
+the pre-registrations fix it.
 """
 
 import argparse
@@ -67,7 +67,8 @@ import numpy as np
 from scipy import stats
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-V2 = os.path.normpath(os.path.join(HERE, "..", "github_upload", "v2"))
+V2 = next((p for p in (os.path.normpath(os.path.join(HERE, "..", *d, "v2")) for d in ((), ("github_upload",)))
+           if os.path.isdir(p)), os.path.normpath(os.path.join(HERE, "..", "v2")))
 sys.path.insert(0, V2)
 
 # archived fingerprints (run_all.sh WANT[], log header)

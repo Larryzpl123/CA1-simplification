@@ -1,26 +1,71 @@
-# CA1 microcircuit simplification: emergent gamma, and the artifacts that hide it
+# CA1 microcircuit simplification: which pathway a gamma-band peak requires
 
-**Peilin (Larry) Zhong** · Shady Side Academy, Pittsburgh, PA
+**Peilin Larry Zhong** · Shady Side Academy, Pittsburgh, PA
 
----
-
-> **The current paper is Version 5** (all versions: [10.5281/zenodo.21272958](https://doi.org/10.5281/zenodo.21272958)). It **withdraws two claims** made in Versions 2 and 3, and answers the question they left open with a new controlled experiment. Neither withdrawal was caught by anything in this repository; both were put to the author by a researcher who works on PING. See `RELEASE_NOTES_v4.0.md`.
->
-> ## ⚠️ Version 1 of this work reached a conclusion that Version 2 reverses.
->
-> **v1 concluded that emergent gamma is absent from reduced CA1 models. That conclusion is wrong**, and it is wrong for two independent reasons: v1's "networks" contained essentially no synapses, and the spectral statistic it used is blind to gamma in a theta-driven network.
->
-> **v1 is preserved here, unmodified, on purpose.** The corrigendum in the v2 paper cannot be independently checked without it. It is not deleted, and it should not be.
->
-> If you are here for the science, read **v2**. If you are here to check the corrigendum, read **v1** as well.
+Code, pre-registrations, run logs and figures for *What survives the nulls? A pathway required for one peak, 20-90 Hz, in a reduced CA1 network* (Version 6).
+Paper, all versions: [10.5281/zenodo.21272958](https://doi.org/10.5281/zenodo.21272958).
 
 ---
 
-## What v2 found
+> **The current paper is Version 6.** It withdraws two conclusions of Version 5:
+>
+> - that the slope of period against GABA decay time shows a PING mechanism. The slope stays positive after the excitatory-to-inhibitory (E→I) pathway is removed.
+> - that only 2 of the 5 configurations show a peak. That came from median p values. With new seeds and p values combined across seeds, all 5 do.
+>
+> **Version 1 concluded that gamma is absent from reduced CA1 models. That was wrong**, and Version 2 corrected it. The v1 code is kept unmodified so the correction can be checked; see [below](#what-was-wrong-in-v1).
 
-Two things, and they are inseparable.
+## What Version 6 found
 
-**1. The standard analysis is broken for driven networks.** In these models theta is *imposed* as a drive rather than emergent. If the population locks tightly enough to that drive, the drive's harmonic comb enters the gamma band. It does not merely add a spurious peak, it *becomes* the peak:
+A network of 320 pyramidal cells and 80 interneurons, driven at 6 Hz, has a peak between 20 and 90 Hz in the spectrum of the summed pyramidal firing rate. Version 6 asks which pathway that peak requires.
+
+It tests each peak against two nulls. **Jitter** moves every spike on its own by up to 25 ms, which removes fine synchrony between cells and also each cell's regular firing. **Shift** slides each cell's whole train by one offset, which removes synchrony between cells and keeps each cell's own firing pattern.
+
+Number of GABA decay times (out of 8) with a significant peak, seeds 400-404:
+
+| condition | jitter | shift | pyramidal rate (Hz) |
+|---|---|---|---|
+| intact | 8 | 8 | 8.4 to 3.3 |
+| E→I removed | 7 | 2 | 30.9 to 19.3 |
+| E→I removed, Poisson input restores interneuron rate | 1 | 1 | 8.9 to 3.3 |
+| E→I removed, raised current restores interneuron rate | 0 | 0 | 8.4 to 3.7 |
+| I→I removed (exploratory, rate not matched) | 8 | 7 | 6.1 to 0.2 |
+
+- In this model the peak requires E→I, which is consistent with PING. Restoring the interneuron rate does not bring it back at most decay times.
+- The two nulls disagree only when removing E→I has raised the pyramidal rate into the band. This comparison was made after the registered analysis.
+- Nothing is concluded about I→I, because its removal was not rate-controlled.
+
+## Reproducing Version 6
+
+```bash
+pip install -r requirements-frozen.txt     # exact versions
+cd followup
+python3 followup_runs.py analyze3          # verdicts from the saved results, no simulation
+python3 make_figures.py                    # Figures 1, 3 and 4, from the saved results
+python3 make_schematic.py                  # Figure 2, runs its own simulations
+```
+
+`followup_runs.py` imports the model and the statistic from `v2/` and stops if their SHA-256 hashes differ from the archived ones.
+
+To run the simulations again, from `followup/`, in this order:
+
+| step | command | rules fixed in |
+|---|---|---|
+| 1 | `followup_runs.py ping --knockout none --band 20 90`, then `ii`, then `ei`; then `analyze` | PREREG1: `PREREG_knockout_C9_2026-12-11.md` |
+| 2 | `followup_runs.py run2` for each of its conditions; then `analyze2` | PREREG2: `PREREG2_shift_2026-12-12.md` |
+| 3 | `followup_runs.py cal3`; `run3` for each of its conditions; then `analyze3` | PREREG3: `PREREG3_control_2026-12-13.md` |
+| 4 | `followup_runs.py sens3` for each condition; then `sens3_analyze` | exploratory: drive-phase-preserving shift |
+| 5 | `broadband_residual.py`, `i_population_spectrum.py` | exploratory |
+| 6 | `shift_null_validation.py` | validation on synthetic spike trains |
+
+`-h` after a job name lists its conditions. Each job writes over its own `.json` file in `followup/`, so work on a copy to keep the archived results. The `.log` files are the printed output of the archived runs.
+
+The three pre-registrations are files frozen on the author's computer on 11, 12 and 13 December 2026. No public registry was used. PREREG1 is written partly in Chinese.
+
+---
+
+## What Versions 2 to 5 established about the statistic
+
+In these models theta is imposed as a drive. If the population locks tightly to it, the drive's harmonics enter the gamma band and become the largest peak:
 
 | | |
 |---|---|
@@ -28,56 +73,20 @@ Two things, and they are inseparable.
 | Gamma-free spike trains at σ ≤ 12 ms locking | 12–37 dB of "gamma", and a **surrogate null test calls them significant in 100% of datasets** |
 | A **real** 40 / 55 / 68 Hz rhythm under tight locking | the raw statistic reports its peak at **30.0 Hz in every case** |
 
-The last row is the important one. The comb does not only create false positives. **It masks real rhythms.** The statistic's output is nearly uncorrelated with the gamma content it claims to measure.
 
-**And no screen repairs this.** The obvious response is to keep the statistic and add more checks. Run the raw statistic followed by *every* screen in the paper, on ground truth:
+Screening the peak afterwards does not help, because the real rhythm was never the peak that was tested. The code removes the bins around each harmonic before taking the maximum, and Version 6 keeps that step. These demonstrations used the 30-80 Hz band and have not been repeated for 20-90 Hz. `followup/shift_null_validation.log` gives false-positive rates for the current band.
 
-```
-                          raw + 4 screens        notched + 4 screens
-  no rhythm               61.2 Hz  rejected      61.2 Hz  rejected
-  theta-locked, no gamma  30.0 Hz  rejected      33.6 Hz  rejected
-  GROUND-TRUTH 40 Hz      30.0 Hz  REJECTED  X   40.0 Hz  found
-  GROUND-TRUTH 55 Hz      30.0 Hz  REJECTED  X   55.1 Hz  found
-```
+Two earlier readings of the period fit were withdrawn in Version 4: that its intercept is a loop delay, and that network size is what decides whether the rhythm appears.
 
-It rejects the genuine rhythms. And every screen is *correct* in doing so: the peak it was handed really is significant, really is at a band edge, and really is the drive's fifth harmonic. All three verdicts are true. None of them is about the rhythm, because the rhythm was never the peak.
-
-A screen can only reject a peak the statistic has already found.
-
-**2. Once the analysis is repaired, emergent gamma is there.** Excise the drive's harmonic comb before taking the maximum. Then, in a network with an excitatory–inhibitory loop that actually exists:
-
-$$T_{\text{cycle}} = 16.8 + 0.760\,\tau_{\text{GABA}} \quad \text{(ms)}$$
-
-slope +0.760 ± 0.113, R² = 0.884, **p = 0.0005**, on a criterion fixed in advance and seeds never previously used. That is PING. The 16.8 ms intercept is the fixed part of the loop delay.
-
-**The 320-neuron network has it. The 80-neuron network does not. Network size, not reduction, is the switch.**
-
----
-
-## The one idea worth taking away
-
-Nine checks are listed in §4 of the paper. **Eight of them can only reject.**
-
-And one of the nine is not a screen at all. Removing the comb changes *what the statistic reports*; the others take the peak the statistic reported and ask whether it can be dismissed. Those are different acts, and the table above shows that no quantity of the second kind substitutes for the first: with the comb still in the spectrum, every screen in this paper fires correctly and the genuine rhythm is rejected anyway.
-
-**No amount of screening can turn a surviving peak into a rhythm either.** Only the ninth check can, and it is not a statistic. It is an experiment: perturb the mechanism you are naming, and see whether the peak responds the way that mechanism requires.
-
-In this study, a repaired statistic and four screens left a significant peak standing in two conditions. The ninth check killed it in one and confirmed it in the other.
-
----
-
-## Reproducing it
+To rerun the Version 2 to 5 analyses:
 
 ```bash
 cd v2
-pip install -r ../requirements.txt           # floors — to run it
-pip install -r ../requirements-frozen.txt    # exact pins — to reproduce the logged numbers
-bash run_all.sh                              # ~1.5–2 h total
+pip install -r ../requirements-frozen.txt
+bash run_all.sh                              # about 1.5 to 2 h
 ```
 
-`run_all.sh` **refuses to run** if the source hashes do not match. That gate is not ceremony. Two machines once produced *"gamma 8.51 dB, verdict GAMMA"* and *"gamma 3.17 dB, verdict no gamma"* for what was believed to be the same experiment, because they were executing different files, and nothing in the output said so. With the gate in place, two machines with different Python (3.13 / 3.12), numpy (2.5 / 2.2) and hardware reproduced every table **to the last digit**.
-
-Raw logs from both machines are in `results/`.
+`run_all.sh` refuses to run if the source hashes do not match. Logs from two machines are in `results/`.
 
 | file | what it does | runtime |
 |---|---|---|
@@ -85,14 +94,14 @@ Raw logs from both machines are in `results/`.
 | `v2/v1_diagnosis.py` | the four measurements the corrigendum rests on, computed from v1's own source | ~1 min |
 | `v2/artifact_demo.py` | every artifact, on synthetic spike trains, **with no network at all** | ~9 min |
 | `v2/ca1_v2.py` | the corrected CA1 microcircuit, and the positive control | ~17 min |
-| `v2/ping_scaling_test.py` | **the pre-registered PING test** — the only check that confirms | ~35 min |
+| `v2/ping_scaling_test.py` | the period-against-decay test. Version 6 no longer treats its slope as evidence for PING | ~35 min |
 | `v2/make_figures.py` | the six figures, written to `figures/` | ~6 min |
 
 One script sits outside the hash gate, deliberately:
 
 | file | what it does | runtime |
 |---|---|---|
-| `v2/job_b_noise_matched.py` | **the fluctuation-matched networks of §3.8** — the new result in Version 4 | ~35 min |
+| `v2/job_b_noise_matched.py` | **the fluctuation-matched networks of §3.8** — added in Version 4 | ~35 min |
 
 It is not gated because it changes no gated computation. It imports `ca1_v2.build_and_run` and `ping_scaling_test.test_rhythm` **unchanged** and calls them with different connection probabilities. It asserts at import that every matched coefficient of variation equals its target to within 1e-9 and that every matched probability is below 1, and it refuses to let the 80 + 20 result be interpreted unless its unchanged 320 + 80 control passes first. That control reproduces the gated code's fit to the last digit, which is what licenses trusting the number beside it.
 
@@ -100,11 +109,9 @@ And three tools that check the work rather than doing it:
 
 | file | what it does |
 |---|---|
-| `v2/audit_manuscript.py` | extracts every number in the manuscript, looks for it in the logs, **exits non-zero on any it cannot find**. Currently: 290 claims, 264 in a log, 21 derived, 5 cited, 0 unsupported. Until v4.0 its extractor skipped every percentage in the paper, silently; see `RELEASE_NOTES_v4.0.md`. |
+| `v2/audit_manuscript.py` | extracts every number in the manuscript, looks for it in the logs, **exits non-zero on any it cannot find**. It was written for Versions 2 to 5 and has not been run on Version 6. |
 | `v2/compare_runs.py` | compares two runs on their numbers and verdicts, ignoring prose and timings. So a comment change does not require re-running an hour of simulation on a second machine to certify it. |
 | `v2/semantic_hash.py` | fingerprints the AST rather than the source bytes: two files with the same semantic hash compute the same thing. |
-
-`audit_manuscript.py` is the one that matters. It found two false claims in the paper — see the v2.2 release notes — and neither was found by reading.
 
 ---
 
@@ -129,30 +136,24 @@ It was ten uncoupled neurons sharing a 6 Hz drive. The sparsification arm remove
 
 ---
 
-## Versioning — the paper and this code are numbered separately
+## Versioning: the paper and this code are numbered separately
 
-The two numbers collide, so read this once:
+| | numbering |
+|---|---|
+| **the paper** | Versions 1 to **6**, whole integers only |
+| **this code** | v1.0, v1.1, v2.0, v2.1, v2.2, v3.0, v3.1, v4.0, **v6.0** |
 
-| | numbering | meaning |
-|---|---|---|
-| **the paper** | Version 1, Version 2, Version 3, **Version 4** | which *paper*. Whole integers only |
-| **the paper's Zenodo record** | 1.0, 2.0, 3.0, 3.0.1, 3.0.2, **4.0** | which *upload* of that paper |
-| **this code** | v1.0, v1.1, v2.0, v2.1, v2.2, v3.0, v3.1, **v4.0** | which *release of the code* for that paper |
-
-**A code release number is not a paper number, and counting code releases does not count papers.** There is no paper v2.1 and no paper v3.1: those are releases. The code's major number tracks the paper it was written for, so v3.0 and v3.1 are two releases of the code for Version **3**, v4.0 is the code for Version **4**, and v2.0–v2.2 accompanied Version 2 and are superseded, not earlier papers. There have been eight code releases and four papers.
-
-The paper's Zenodo record has a third component when an upload had to be redone without the paper changing. 3.0 was a .docx by mistake; 3.0.1 carried a manuscript whose title page and reference list disagreed about which code release accompanies it. The text is identical across 3.0, 3.0.1 and 3.0.2. Zenodo files cannot be replaced after publication, so these are separate records rather than edits, and the superseded ones stay visible and say so.
-
-The Zenodo record for the code and the Zenodo record for the paper are separate records with separate DOIs, and both show a field called "Version". They do not mean the same thing.
-
----
+The code's major number is the version of the paper it was written for. Version 5 changed no code and used v4.0, so there is no v5.0. The paper and the code have separate Zenodo records with separate DOIs.
 
 ## Citing
 
 | | DOI |
 |---|---|
-| **v4 preprint** | [10.5281/zenodo.21444322](https://doi.org/10.5281/zenodo.21444322) · all versions: `10.5281/zenodo.21272958` |
-| **v4 code (v4.0)** | [10.5281/zenodo.21444272](https://doi.org/10.5281/zenodo.21444272) · all versions: `10.5281/zenodo.21265445` |
+| **paper, all versions** | [10.5281/zenodo.21272958](https://doi.org/10.5281/zenodo.21272958) |
+| **code, all versions** | [10.5281/zenodo.21265445](https://doi.org/10.5281/zenodo.21265445) |
+| v5 preprint | [10.5281/zenodo.21707501](https://doi.org/10.5281/zenodo.21707501) |
+| v4 preprint | [10.5281/zenodo.21444322](https://doi.org/10.5281/zenodo.21444322) |
+| v4 code (v4.0), also used by Version 5 | [10.5281/zenodo.21444272](https://doi.org/10.5281/zenodo.21444272) |
 | v3 preprint | [10.5281/zenodo.21393420](https://doi.org/10.5281/zenodo.21393420) |
 | v3 code (v3.1) | [10.5281/zenodo.21392319](https://doi.org/10.5281/zenodo.21392319) |
 | v2 preprint | [10.5281/zenodo.21352530](https://doi.org/10.5281/zenodo.21352530) |
@@ -160,27 +161,18 @@ The Zenodo record for the code and the Zenodo record for the paper are separate 
 | v1 preprint | [10.5281/zenodo.21272959](https://doi.org/10.5281/zenodo.21272959) · carries a notice: its conclusion is wrong |
 | v1 code | [10.5281/zenodo.21273211](https://doi.org/10.5281/zenodo.21273211) |
 
-The version-specific DOIs above are deliberately not quoted for v4. A release DOI is minted *from* the release, so any file inside the archive that names it states a number it could not know; v3.0 shipped with that bug and had to be superseded. The concept DOIs exist beforehand and resolve to the latest version.
-
-Of the five gated simulation scripts in v4.0, three are byte-identical to v2.2 and two (`ca1_v2.py`, `ping_scaling_test.py`) changed in comments and printed prose only, with an identical AST and every number and verdict certified identical by `compare_runs.py`. `ping_scaling_test.py` was re-run anyway and the new log is archived, because the previous log printed a claim the paper has now retracted, and an archive that contradicts the paper is the failure this paper is about.
-
----
+The DOI of v6.0 itself is not listed, because it is created from the release that contains this file. The two all-versions DOIs lead to the latest version.
 
 ## Layout
 
 ```
-v2/          the corrected code. Start here.
-v1/          v1 source, unmodified. Kept so the corrigendum can be checked.
-results/     raw run logs from both machines. The reproducibility claim lives here.
-figures/     the six figures (pdf + png). The ONLY copy. v2/make_figures.py
-             writes here and nowhere else -- see RELEASE_NOTES_v2.1.md for why
-             that sentence had to be written down.
+followup/    Version 6: pre-registrations, scripts, results (.json), logs, figures
+v2/          the model and the statistic, used by Versions 2 to 6
+v1/          v1 source, unmodified
+results/     run logs for Versions 2 to 5
+figures/     figures for Versions 2 to 5
 ```
 
-**The manuscript is not in this repository.** It lives on Zenodo, where it has a
-DOI, a version history and an archival guarantee. A second copy here would be a
-copy that goes stale the first time the paper is revised, and it would go stale
-silently. That is the exact failure mode this paper is about, and it would be a
-poor place to reproduce it.
+The manuscript is on Zenodo and not in this repository.
 
 MIT licence for the code. Manuscript CC-BY-4.0 on Zenodo.

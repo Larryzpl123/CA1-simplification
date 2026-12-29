@@ -1,11 +1,11 @@
 {
-  "title": "CA1-simplification: Code, run logs and figures for \"Screens Reject, Only Mechanism Confirms: Recovering Emergent Gamma in a Reduced Hippocampal CA1 Microcircuit\"",
+  "title": "CA1-simplification: Code, run logs and figures for \"What survives the nulls? A pathway required for one peak, 20-90 Hz, in a reduced CA1 network\"",
   "upload_type": "software",
   "license": "MIT",
-  "version": "4.0",
+  "version": "6.0",
   "creators": [
     {
-      "name": "Zhong, Peilin",
+      "name": "Zhong, Peilin Larry",
       "affiliation": "Shady Side Academy, Pittsburgh, PA, USA"
     }
   ],
@@ -19,10 +19,12 @@
   "keywords": [
     "computational neuroscience",
     "hippocampal CA1",
+    "gamma",
     "PING",
     "neural oscillations",
-    "spectral artifacts",
     "surrogate testing",
+    "pathway removal",
+    "rate matching",
     "pre-registration",
     "reproducibility"
   ]

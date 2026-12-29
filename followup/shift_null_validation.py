@@ -20,7 +20,8 @@ import argparse, json, os, sys, time
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "github_upload", "v2"))
+sys.path.insert(0, next(p for p in (os.path.join(HERE, "..", "v2"), os.path.join(HERE, "..", "github_upload", "v2"))
+                        if os.path.isdir(p)))
 import spectral_null as S                                   # noqa: E402
 
 BAND, DRIVE, T, N = (20.0, 90.0), 6.0, 20.0, 320

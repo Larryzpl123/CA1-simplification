@@ -77,9 +77,9 @@ def fig_knockout():
             ax.plot(taus, y, color=col, lw=2, marker=mk, ms=5.5, mec="white", mew=0.8, label=lab)
     axs[0].axhline(0, color=INK2, lw=0.9, ls=(0, (4, 3)))
     axs[0].set_ylabel("peak margin (dB)\npeak prominence − mean of shift null")
-    axs[0].set_title("A  Pyramidal spectral peak prominence", loc="left", fontsize=10, fontweight="bold")
-    axs[1].set_title("B  Pyramidal rate", loc="left", fontsize=10, fontweight="bold")
-    axs[2].set_title("C  Interneuron rate", loc="left", fontsize=10, fontweight="bold")
+    axs[0].set_title("a  Pyramidal spectral peak prominence", loc="left", fontsize=10, fontweight="bold")
+    axs[1].set_title("b  Pyramidal rate", loc="left", fontsize=10, fontweight="bold")
+    axs[2].set_title("c  Interneuron rate", loc="left", fontsize=10, fontweight="bold")
     for ax in axs:
         tau_axis(ax, taus); ax.set_xlabel("τ_GABA (ms)")
     for ax in axs[1:]:
@@ -91,7 +91,7 @@ def fig_knockout():
     fig.legend(h, l, loc="lower center", ncol=5, frameon=False, fontsize=8.5, bbox_to_anchor=(0.5, 0.045))
     h2 = [Line2D([], [], marker="o", ls="", ms=7, mec=INK2, color=INK2),
           Line2D([], [], marker="o", ls="", ms=7, mec=INK2, mew=1.4, color="white")]
-    fig.legend(h2, ["panel A, filled: network rhythm present (both nulls, Holm p < .05)", "open: not present"],
+    fig.legend(h2, ["panel a, filled: peak present (both nulls, Holm p < .05)", "open: not present"],
                loc="lower center", ncol=2, frameon=False, fontsize=8.5, bbox_to_anchor=(0.5, -0.015))
     fig.text(0.006, 0.995, "Seeds 400–404, five per point; small markers are single seeds, lines are medians. Band 20–90 Hz, 2000 surrogates per null.",
              va="top", fontsize=8, color=INK2)
@@ -116,13 +116,13 @@ def fig_jobb():
         for t, p in zip(taus, per):
             ax.plot(t, p, marker=mk, ms=7.5, mec=col, mew=1.6, color=col if pres[t] else "white", zorder=3)
         ax.plot([], [], color=col, marker=mk, lw=2, ms=6.5,
-                label=f"{lab}: slope {reg.slope:+.2f} ± {reg.stderr:.2f} ms/ms, {pt}; rhythm at {sum(pres.values())}/8")
+                label=f"{lab}: slope {reg.slope:+.2f} ± {reg.stderr:.2f} ms/ms, {pt}; peak at {sum(pres.values())}/8")
         print(k, f"slope {reg.slope:+.3f} se {reg.stderr:.3f} p {reg.pvalue:.5f} present {sum(pres.values())}")
     ax.set_xticks(taus); ax.set_xlim(0.5, 25.5); ax.grid(axis="y", color=GRID, lw=0.8); ax.set_axisbelow(True)
     ax.set_xlabel("τ_GABA (ms)"); ax.set_ylabel("period of the median peak (ms)")
     ax.legend(frameon=False, fontsize=8, loc="upper left")
     ax.set_title("Period versus inhibitory decay", loc="left", fontsize=10, fontweight="bold")
-    fig.text(0.012, 0.012, "Seeds 300–304. Filled: network rhythm present (both nulls); open: not present. Dashed line: slope not significant.",
+    fig.text(0.012, 0.012, "Seeds 300–304. Filled: peak present (both nulls); open: not present. Dashed line: slope not significant.",
              fontsize=7.5, color=INK2)
     fig.tight_layout(rect=(0, 0.035, 1, 1))
     fig.savefig(os.path.join(OUT, "fig_period_vs_tau.png")); plt.close(fig)
@@ -146,10 +146,10 @@ def fig_table2():
     ax.set_yticks(range(len(cs))); ax.set_yticklabels(cs[::-1]); ax.set_ylim(-0.6, len(cs) - 0.1)
     ax.grid(axis="x", color=GRID, lw=0.8); ax.set_axisbelow(True)
     ax.set_xlabel("peak margin (dB): peak prominence − mean of shift null")
-    ax.set_title("All five configurations show a network rhythm", loc="left", fontsize=10, fontweight="bold")
+    ax.set_title("Peak margin in the five configurations", loc="left", fontsize=10, fontweight="bold")
     fig.text(0.012, 0.012, "Seeds 110–114. Circles: single seeds; diamond: median.", fontsize=7.5, color=INK2)
     fig.tight_layout(rect=(0, 0.04, 0.82, 1))
-    fig.savefig(os.path.join(OUT, "fig_five_configurations.png")); plt.close(fig)
+    fig.savefig(os.path.join(OUT, "fig_five_configurations.png"), bbox_inches="tight", pad_inches=0.08); plt.close(fig)
 
 
 if __name__ == "__main__":

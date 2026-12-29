@@ -1,38 +1,33 @@
 cff-version: 1.2.0
 message: "If you use this software or the results in it, please cite the preprint."
-title: "CA1-simplification: Code, run logs and figures for \"Screens Reject, Only Mechanism Confirms\""
+title: "CA1-simplification: Code, run logs and figures for \"What survives the nulls? A pathway required for one peak, 20-90 Hz, in a reduced CA1 network\""
 authors:
   - family-names: Zhong
-    given-names: Peilin
-    alias: Larry
+    given-names: Peilin Larry
     affiliation: "Shady Side Academy, Pittsburgh, PA, USA"
     email: 27zhongp@shadysideacademy.org
-version: "4.0"
-date-released: 2026-07-20
+version: "6.0"
+date-released: 2026-12-29
 license: MIT
 repository-code: "https://github.com/Larryzpl123/CA1-simplification"
 abstract: >-
-  Reduced spiking-network models of hippocampal CA1 are validated by asking
-  whether they preserve theta and gamma, using spectral peak prominence. In
-  these models theta is imposed as a drive. This work shows that combination
-  makes the criterion unusable: the drive's harmonic comb both creates false
-  gamma (100% false-positive rate against a surrogate null at tight phase
-  locking) and MASKS real gamma, and no screen recovers it, because a screen
-  can only reject a peak the statistic has already found. Once the comb is
-  excised from the spectrum before the maximum is taken, emergent PING gamma
-  is recovered and confirmed by a pre-registered mechanistic test: the cycle
-  period is affine in the inhibitory decay constant (slope +0.760 +/- 0.113,
-  p = 0.0005). Version 4 adds a controlled experiment showing that the switch
-  between the null result and the PING result is the input fluctuation and
-  not the cell count, and withdraws two claims made in earlier versions.
-  Version 1 of this work reached the opposite conclusion and is corrected here.
+  Simulation code, analysis code, pre-registrations, run logs and figures for a
+  reduced hippocampal CA1 network driven at 6 Hz. Version 6 tests which pathway
+  a 20-90 Hz peak in the summed pyramidal-cell rate spectrum requires. It uses
+  two surrogate nulls, spike jitter and whole-train circular shift, and two
+  controls that restore interneuron firing rate after excitatory-to-inhibitory
+  connections are removed. In this model the peak requires that pathway. The
+  mechanism inferred in Version 5 from the slope of period against GABA decay
+  time is withdrawn. The code for Versions 1 to 5 is retained unchanged.
 keywords:
   - computational neuroscience
   - hippocampal CA1
+  - gamma
   - PING
   - neural oscillations
-  - spectral artifacts
   - surrogate testing
+  - pathway removal
+  - rate matching
   - pre-registration
   - reproducibility
 references:
@@ -55,10 +50,10 @@ identifiers:
       DOI exists before the release and resolves to the latest one.
 preferred-citation:
   type: article
-  title: "Screens Reject, Only Mechanism Confirms: Recovering Emergent Gamma in a Reduced Hippocampal CA1 Microcircuit"
+  title: "What survives the nulls? A pathway required for one peak, 20-90 Hz, in a reduced CA1 network"
   authors:
     - family-names: Zhong
-      given-names: Peilin
+      given-names: Peilin Larry
       affiliation: "Shady Side Academy, Pittsburgh, PA, USA"
   year: 2026
   doi: 10.5281/zenodo.21272958
