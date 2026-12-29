@@ -1,0 +1,38 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+  distutils: provided via `import setuptools` (.pth hook not active)
+==============================================================================
+VERSION FINGERPRINT  —  these must match on every machine
+==============================================================================
+  spectral_null.py       sha256[:12] = 5a50478f81c8
+  ca1_v2.py              sha256[:12] = 817b29fbb9b6
+  artifact_demo.py       sha256[:12] = 3a4732283381
+  ping_scaling_test.py   sha256[:12] = b2f43bf04529
+  v1_diagnosis.py        sha256[:12] = 568c312de2b8
+  --------------------------------------------------------------------------
+  brian2                 = 2.10.1
+  numpy                  = 2.5.1
+  scipy                  = 1.18.0
+  matplotlib             = 3.11.0
+  python                 = 3.13.18
+  job                    = c2 (un-notched spectrum vs comb tooth, intact 320+80)
+  band                   = 30-80 Hz (archived)
+  tau_GABA               = [24] ms
+  seeds                  = [200, 201, 202, 203, 204]
+==============================================================================
+
+tau_GABA = 24 ms
+   seed   peak   arch  tooth  d(bins)  Ppk/Ptooth dB  Ppk/local dB  local max
+    200   32.2   30.8     30    +18.2            1.8           3.7       True   <-- DIFFERS FROM ARCHIVE
+    201   30.5   30.5     30     +4.2            3.4           4.8       True
+    202   34.9   31.0     36     -8.9            7.1           4.0       True   <-- DIFFERS FROM ARCHIVE
+    203   34.4   32.6     36    -12.9            9.0           4.4       True   <-- DIFFERS FROM ARCHIVE
+    204   31.0   33.6     30     +8.2            7.0           4.3       True   <-- DIFFERS FROM ARCHIVE
+  wrote /Users/larryzhong/Desktop/Research/Hippocampus CA1/followup/c2_tau24.png
+
+Reference, measured leakage of a comb tooth (spectral_null.py, sigma = 3 ms
+locking, worst case): +1 bin +25.6 dB, +2 bins +3.2 dB, +3 bins -0.9 dB.
+So at d >= 4 bins the documented leakage is already below background.
+Single PSD bins are noisy (about 3 Welch segments at 20 s); judge with the
+figure and the Ppk/local column, not the local-max flag alone.
+SANITY FAILED: notched peaks differ from the archive. Stop; do not interpret.

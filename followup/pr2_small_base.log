@@ -1,0 +1,64 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+==============================================================================
+VERSION FINGERPRINT  —  these must match on every machine
+==============================================================================
+  spectral_null.py       sha256[:12] = 5a50478f81c8
+  ca1_v2.py              sha256[:12] = 817b29fbb9b6
+  artifact_demo.py       sha256[:12] = 3a4732283381
+  ping_scaling_test.py   sha256[:12] = b2f43bf04529
+  v1_diagnosis.py        sha256[:12] = 568c312de2b8
+  --------------------------------------------------------------------------
+  brian2                 = 2.10.1
+  numpy                  = 2.5.1
+  scipy                  = 1.18.0
+  matplotlib             = 3.11.0
+  python                 = 3.13.18
+  job                    = run2 small_base (PREREG2)
+  band                   = 20-90 Hz
+  N_surr (jitter, shift) = 2000
+==============================================================================
+
+  probabilities: {'p_ee': 0.02, 'p_ei': 0.2, 'p_ie': 0.25, 'p_ii': 0.2}
+  tau= 2ms seed=300 rate_E=  9.5 rate_I= 62.4 pk= 40.0 obs= 7.01 p_jit=0.429 p_shift=0.391 edge=0 kdrive=None | I: pk= 40.4 p_shift=0.328
+  tau= 2ms seed=301 rate_E=  9.3 rate_I= 61.6 pk= 50.9 obs= 8.04 p_jit=0.064 p_shift=0.048 edge=0 kdrive=None | I: pk= 50.9 p_shift=0.229
+  tau= 2ms seed=302 rate_E=  9.0 rate_I= 59.9 pk= 32.1 obs= 6.98 p_jit=0.405 p_shift=0.444 edge=0 kdrive=None | I: pk= 33.3 p_shift=0.791
+  tau= 2ms seed=303 rate_E=  8.9 rate_I= 57.9 pk= 40.8 obs= 6.98 p_jit=0.472 p_shift=0.409 edge=0 kdrive=None | I: pk= 40.8 p_shift=0.035
+  tau= 2ms seed=304 rate_E=  9.4 rate_I= 61.7 pk= 46.6 obs= 6.50 p_jit=0.743 p_shift=0.699 edge=0 kdrive=None | I: pk= 46.6 p_shift=0.512
+  tau= 3ms seed=300 rate_E=  8.1 rate_I= 48.6 pk= 38.6 obs= 7.72 p_jit=0.132 p_shift=0.099 edge=0 kdrive=None | I: pk= 38.6 p_shift=0.353
+  tau= 3ms seed=301 rate_E=  7.8 rate_I= 47.4 pk= 28.6 obs= 8.41 p_jit=0.024 p_shift=0.019 edge=0 kdrive=None | I: pk= 52.0 p_shift=0.045
+  tau= 3ms seed=302 rate_E=  7.5 rate_I= 46.3 pk= 38.1 obs= 7.61 p_jit=0.137 p_shift=0.152 edge=0 kdrive=None | I: pk= 34.5 p_shift=0.209
+  tau= 3ms seed=303 rate_E=  7.4 rate_I= 44.6 pk= 37.1 obs= 8.68 p_jit=0.014 p_shift=0.012 edge=0 kdrive=None | I: pk= 37.1 p_shift=0.030
+  tau= 3ms seed=304 rate_E=  8.0 rate_I= 46.8 pk= 31.1 obs= 9.19 p_jit=0.002 p_shift=0.002 edge=0 kdrive=None | I: pk= 31.1 p_shift=0.025
+  tau= 4ms seed=300 rate_E=  7.2 rate_I= 40.7 pk= 35.3 obs= 8.08 p_jit=0.061 p_shift=0.049 edge=0 kdrive=None | I: pk= 35.3 p_shift=0.040
+  tau= 4ms seed=301 rate_E=  7.0 rate_I= 39.3 pk= 28.6 obs= 7.11 p_jit=0.294 p_shift=0.278 edge=0 kdrive=None | I: pk= 55.2 p_shift=0.184
+  tau= 4ms seed=302 rate_E=  6.6 rate_I= 38.8 pk= 32.8 obs= 7.56 p_jit=0.148 p_shift=0.136 edge=0 kdrive=None | I: pk= 56.2 p_shift=0.090
+  tau= 4ms seed=303 rate_E=  6.4 rate_I= 37.0 pk= 50.4 obs= 8.27 p_jit=0.043 p_shift=0.024 edge=0 kdrive=None | I: pk= 50.4 p_shift=0.005
+  tau= 4ms seed=304 rate_E=  7.2 rate_I= 38.4 pk= 29.2 obs= 9.38 p_jit=0.003 p_shift=0.000 edge=0 kdrive=None | I: pk= 29.2 p_shift=0.005
+  tau= 6ms seed=300 rate_E=  6.4 rate_I= 31.7 pk= 35.2 obs= 9.59 p_jit=0.002 p_shift=0.001 edge=0 kdrive=None | I: pk= 35.2 p_shift=0.005
+  tau= 6ms seed=301 rate_E=  6.0 rate_I= 29.8 pk= 39.4 obs= 9.36 p_jit=0.001 p_shift=0.002 edge=0 kdrive=None | I: pk= 39.4 p_shift=0.010
+  tau= 6ms seed=302 rate_E=  5.7 rate_I= 29.9 pk= 40.2 obs= 8.58 p_jit=0.011 p_shift=0.012 edge=0 kdrive=None | I: pk= 40.2 p_shift=0.020
+  tau= 6ms seed=303 rate_E=  5.4 rate_I= 28.8 pk= 40.4 obs= 8.64 p_jit=0.018 p_shift=0.011 edge=0 kdrive=None | I: pk= 40.4 p_shift=0.025
+  tau= 6ms seed=304 rate_E=  6.5 rate_I= 29.3 pk= 31.1 obs= 8.24 p_jit=0.032 p_shift=0.018 edge=0 kdrive=None | I: pk= 24.5 p_shift=0.045
+  tau= 8ms seed=300 rate_E=  5.9 rate_I= 26.7 pk= 26.9 obs= 7.68 p_jit=0.112 p_shift=0.112 edge=0 kdrive=None | I: pk= 40.4 p_shift=0.020
+  tau= 8ms seed=301 rate_E=  5.5 rate_I= 24.8 pk= 34.8 obs= 8.23 p_jit=0.024 p_shift=0.024 edge=0 kdrive=None | I: pk= 26.4 p_shift=0.035
+  tau= 8ms seed=302 rate_E=  5.1 rate_I= 25.1 pk= 39.4 obs= 8.45 p_jit=0.012 p_shift=0.020 edge=0 kdrive=None | I: pk= 33.6 p_shift=0.005
+  tau= 8ms seed=303 rate_E=  4.8 rate_I= 24.4 pk= 30.9 obs= 7.72 p_jit=0.102 p_shift=0.072 edge=0 kdrive=None | I: pk= 39.9 p_shift=0.005
+  tau= 8ms seed=304 rate_E=  6.0 rate_I= 24.3 pk= 44.6 obs= 9.35 p_jit=0.002 p_shift=0.002 edge=0 kdrive=None | I: pk= 44.6 p_shift=0.005
+  tau=12ms seed=300 rate_E=  5.4 rate_I= 21.6 pk= 43.3 obs= 7.99 p_jit=0.051 p_shift=0.069 edge=0 kdrive=None | I: pk= 25.6 p_shift=0.005
+  tau=12ms seed=301 rate_E=  4.8 rate_I= 19.1 pk= 31.1 obs= 7.31 p_jit=0.185 p_shift=0.196 edge=0 kdrive=None | I: pk= 39.2 p_shift=0.065
+  tau=12ms seed=302 rate_E=  4.4 rate_I= 20.0 pk= 28.9 obs= 8.17 p_jit=0.023 p_shift=0.029 edge=0 kdrive=None | I: pk= 28.9 p_shift=0.010
+  tau=12ms seed=303 rate_E=  4.2 rate_I= 19.5 pk= 31.6 obs= 8.08 p_jit=0.031 p_shift=0.027 edge=0 kdrive=None | I: pk= 25.5 p_shift=0.005
+  tau=12ms seed=304 rate_E=  5.5 rate_I= 19.3 pk= 30.6 obs= 7.41 p_jit=0.109 p_shift=0.154 edge=0 kdrive=None | I: pk= 30.5 p_shift=0.005
+  tau=16ms seed=300 rate_E=  5.3 rate_I= 19.3 pk= 32.0 obs= 7.23 p_jit=0.205 p_shift=0.388 edge=0 kdrive=None | I: pk= 32.0 p_shift=0.149
+  tau=16ms seed=301 rate_E=  4.3 rate_I= 16.4 pk= 31.0 obs= 7.68 p_jit=0.073 p_shift=0.096 edge=0 kdrive=None | I: pk= 33.0 p_shift=0.025
+  tau=16ms seed=302 rate_E=  4.2 rate_I= 17.8 pk= 26.1 obs= 6.63 p_jit=0.496 p_shift=0.609 edge=0 kdrive=None | I: pk= 24.7 p_shift=0.010
+  tau=16ms seed=303 rate_E=  3.8 rate_I= 17.2 pk= 41.3 obs= 7.38 p_jit=0.157 p_shift=0.160 edge=0 kdrive=None | I: pk= 33.0 p_shift=0.189
+  tau=16ms seed=304 rate_E=  5.3 rate_I= 16.6 pk= 45.9 obs= 7.01 p_jit=0.232 p_shift=0.366 edge=0 kdrive=None | I: pk= 31.7 p_shift=0.164
+  tau=24ms seed=300 rate_E=  5.1 rate_I= 16.9 pk= 38.7 obs= 7.76 p_jit=0.048 p_shift=0.222 edge=0 kdrive=None | I: pk= 33.3 p_shift=0.095
+  tau=24ms seed=301 rate_E=  3.8 rate_I= 14.3 pk= 62.4 obs= 7.05 p_jit=0.209 p_shift=0.423 edge=0 kdrive=None | I: pk= 39.7 p_shift=0.154
+  tau=24ms seed=302 rate_E=  4.2 rate_I= 16.0 pk= 33.2 obs= 6.67 p_jit=0.424 p_shift=0.659 edge=0 kdrive=None | I: pk= 47.5 p_shift=0.532
+  tau=24ms seed=303 rate_E=  3.5 rate_I= 14.6 pk= 41.0 obs= 7.40 p_jit=0.104 p_shift=0.231 edge=0 kdrive=None | I: pk= 41.4 p_shift=0.363
+  tau=24ms seed=304 rate_E=  6.0 rate_I= 16.0 pk= 27.1 obs= 7.24 p_jit=0.152 p_shift=0.411 edge=0 kdrive=None | I: pk= 27.1 p_shift=0.109
+
+wrote /Users/larryzhong/Desktop/Research/Hippocampus CA1/followup/pr2_small_base.json

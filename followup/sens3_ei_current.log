@@ -1,0 +1,65 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+==============================================================================
+VERSION FINGERPRINT  —  these must match on every machine
+==============================================================================
+  spectral_null.py       sha256[:12] = 5a50478f81c8
+  ca1_v2.py              sha256[:12] = 817b29fbb9b6
+  artifact_demo.py       sha256[:12] = 3a4732283381
+  ping_scaling_test.py   sha256[:12] = b2f43bf04529
+  v1_diagnosis.py        sha256[:12] = 568c312de2b8
+  --------------------------------------------------------------------------
+  brian2                 = 2.10.1
+  numpy                  = 2.5.1
+  scipy                  = 1.18.0
+  matplotlib             = 3.11.0
+  python                 = 3.13.18
+  job                    = sens3 ei_current (sensitivity analysis, not pre-registered)
+  band                   = 20-90 Hz
+  seeds                  = [400, 401, 402, 403, 404]
+  N_surr (jitter, shift, shift_theta) = 2000
+==============================================================================
+
+  tau= 2ms seed=400 rate_E=  8.6 obs= 6.83 p_jit=0.311 p_shift=0.435 p_shift_theta=0.436 theta locking E: pooled 0.31, per cell 0.33
+  tau= 2ms seed=401 rate_E=  8.4 obs= 6.18 p_jit=0.697 p_shift=0.805 p_shift_theta=0.817 theta locking E: pooled 0.30, per cell 0.32
+  tau= 2ms seed=402 rate_E=  7.9 obs= 7.29 p_jit=0.127 p_shift=0.207 p_shift_theta=0.195 theta locking E: pooled 0.32, per cell 0.34
+  tau= 2ms seed=403 rate_E=  7.9 obs= 6.39 p_jit=0.539 p_shift=0.684 p_shift_theta=0.700 theta locking E: pooled 0.31, per cell 0.34
+  tau= 2ms seed=404 rate_E=  8.5 obs= 7.56 p_jit=0.052 p_shift=0.127 p_shift_theta=0.131 theta locking E: pooled 0.30, per cell 0.33
+  tau= 3ms seed=400 rate_E=  7.4 obs= 6.99 p_jit=0.201 p_shift=0.320 p_shift_theta=0.318 theta locking E: pooled 0.28, per cell 0.30
+  tau= 3ms seed=401 rate_E=  7.3 obs= 6.43 p_jit=0.519 p_shift=0.657 p_shift_theta=0.655 theta locking E: pooled 0.28, per cell 0.29
+  tau= 3ms seed=402 rate_E=  6.7 obs= 6.96 p_jit=0.199 p_shift=0.312 p_shift_theta=0.319 theta locking E: pooled 0.29, per cell 0.32
+  tau= 3ms seed=403 rate_E=  6.8 obs= 5.95 p_jit=0.809 p_shift=0.880 p_shift_theta=0.901 theta locking E: pooled 0.28, per cell 0.30
+  tau= 3ms seed=404 rate_E=  7.3 obs= 6.71 p_jit=0.315 p_shift=0.476 p_shift_theta=0.447 theta locking E: pooled 0.28, per cell 0.29
+  tau= 4ms seed=400 rate_E=  4.7 obs= 6.20 p_jit=0.652 p_shift=0.748 p_shift_theta=0.723 theta locking E: pooled 0.29, per cell 0.32
+  tau= 4ms seed=401 rate_E=  4.7 obs= 7.13 p_jit=0.143 p_shift=0.214 p_shift_theta=0.211 theta locking E: pooled 0.29, per cell 0.31
+  tau= 4ms seed=402 rate_E=  4.1 obs= 6.01 p_jit=0.774 p_shift=0.833 p_shift_theta=0.838 theta locking E: pooled 0.30, per cell 0.33
+  tau= 4ms seed=403 rate_E=  4.2 obs= 6.19 p_jit=0.663 p_shift=0.744 p_shift_theta=0.743 theta locking E: pooled 0.29, per cell 0.32
+  tau= 4ms seed=404 rate_E=  4.7 obs= 7.32 p_jit=0.093 p_shift=0.140 p_shift_theta=0.137 theta locking E: pooled 0.29, per cell 0.31
+  tau= 6ms seed=400 rate_E=  5.8 obs= 7.75 p_jit=0.033 p_shift=0.052 p_shift_theta=0.055 theta locking E: pooled 0.24, per cell 0.25
+  tau= 6ms seed=401 rate_E=  5.8 obs= 6.35 p_jit=0.537 p_shift=0.668 p_shift_theta=0.666 theta locking E: pooled 0.23, per cell 0.24
+  tau= 6ms seed=402 rate_E=  5.1 obs= 6.83 p_jit=0.268 p_shift=0.336 p_shift_theta=0.350 theta locking E: pooled 0.24, per cell 0.25
+  tau= 6ms seed=403 rate_E=  5.3 obs= 6.99 p_jit=0.195 p_shift=0.266 p_shift_theta=0.267 theta locking E: pooled 0.24, per cell 0.25
+  tau= 6ms seed=404 rate_E=  5.8 obs= 7.10 p_jit=0.150 p_shift=0.235 p_shift_theta=0.229 theta locking E: pooled 0.23, per cell 0.24
+  tau= 8ms seed=400 rate_E=  4.2 obs= 6.22 p_jit=0.627 p_shift=0.726 p_shift_theta=0.720 theta locking E: pooled 0.24, per cell 0.25
+  tau= 8ms seed=401 rate_E=  4.1 obs= 7.96 p_jit=0.020 p_shift=0.029 p_shift_theta=0.027 theta locking E: pooled 0.23, per cell 0.25
+  tau= 8ms seed=402 rate_E=  3.6 obs= 6.99 p_jit=0.193 p_shift=0.251 p_shift_theta=0.243 theta locking E: pooled 0.24, per cell 0.27
+  tau= 8ms seed=403 rate_E=  3.8 obs= 7.75 p_jit=0.034 p_shift=0.053 p_shift_theta=0.053 theta locking E: pooled 0.23, per cell 0.25
+  tau= 8ms seed=404 rate_E=  4.3 obs= 6.08 p_jit=0.724 p_shift=0.803 p_shift_theta=0.827 theta locking E: pooled 0.23, per cell 0.24
+  tau=12ms seed=400 rate_E=  4.4 obs= 6.97 p_jit=0.197 p_shift=0.260 p_shift_theta=0.253 theta locking E: pooled 0.21, per cell 0.22
+  tau=12ms seed=401 rate_E=  4.3 obs= 5.63 p_jit=0.930 p_shift=0.964 p_shift_theta=0.961 theta locking E: pooled 0.20, per cell 0.22
+  tau=12ms seed=402 rate_E=  3.7 obs= 6.23 p_jit=0.597 p_shift=0.733 p_shift_theta=0.715 theta locking E: pooled 0.21, per cell 0.23
+  tau=12ms seed=403 rate_E=  3.9 obs= 6.91 p_jit=0.223 p_shift=0.295 p_shift_theta=0.291 theta locking E: pooled 0.20, per cell 0.22
+  tau=12ms seed=404 rate_E=  4.4 obs= 6.51 p_jit=0.446 p_shift=0.528 p_shift_theta=0.543 theta locking E: pooled 0.20, per cell 0.22
+  tau=16ms seed=400 rate_E=  3.4 obs= 6.40 p_jit=0.507 p_shift=0.597 p_shift_theta=0.610 theta locking E: pooled 0.21, per cell 0.24
+  tau=16ms seed=401 rate_E=  3.3 obs= 6.56 p_jit=0.414 p_shift=0.488 p_shift_theta=0.489 theta locking E: pooled 0.21, per cell 0.23
+  tau=16ms seed=402 rate_E=  2.7 obs= 6.19 p_jit=0.658 p_shift=0.741 p_shift_theta=0.756 theta locking E: pooled 0.21, per cell 0.24
+  tau=16ms seed=403 rate_E=  2.9 obs= 5.34 p_jit=0.983 p_shift=0.992 p_shift_theta=0.993 theta locking E: pooled 0.22, per cell 0.25
+  tau=16ms seed=404 rate_E=  3.4 obs= 6.55 p_jit=0.444 p_shift=0.503 p_shift_theta=0.514 theta locking E: pooled 0.20, per cell 0.23
+  tau=24ms seed=400 rate_E=  3.8 obs= 6.92 p_jit=0.205 p_shift=0.288 p_shift_theta=0.304 theta locking E: pooled 0.20, per cell 0.23
+  tau=24ms seed=401 rate_E=  3.7 obs= 6.86 p_jit=0.238 p_shift=0.298 p_shift_theta=0.309 theta locking E: pooled 0.19, per cell 0.22
+  tau=24ms seed=402 rate_E=  3.0 obs= 7.41 p_jit=0.069 p_shift=0.126 p_shift_theta=0.122 theta locking E: pooled 0.21, per cell 0.25
+  tau=24ms seed=403 rate_E=  3.2 obs= 5.83 p_jit=0.870 p_shift=0.913 p_shift_theta=0.918 theta locking E: pooled 0.19, per cell 0.24
+  tau=24ms seed=404 rate_E=  3.7 obs= 6.73 p_jit=0.345 p_shift=0.408 p_shift_theta=0.384 theta locking E: pooled 0.18, per cell 0.22
+
+  runs that do not reproduce the PREREG3 numbers: 0 of 40
+wrote /Users/larryzhong/Desktop/Research/Hippocampus CA1/followup/sens3_ei_current.json

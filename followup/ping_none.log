@@ -1,0 +1,68 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+==============================================================================
+VERSION FINGERPRINT  —  these must match on every machine
+==============================================================================
+  spectral_null.py       sha256[:12] = 5a50478f81c8
+  ca1_v2.py              sha256[:12] = 817b29fbb9b6
+  artifact_demo.py       sha256[:12] = 3a4732283381
+  ping_scaling_test.py   sha256[:12] = b2f43bf04529
+  v1_diagnosis.py        sha256[:12] = 568c312de2b8
+  --------------------------------------------------------------------------
+  brian2                 = 2.10.1
+  numpy                  = 2.5.1
+  scipy                  = 1.18.0
+  matplotlib             = 3.11.0
+  python                 = 3.13.18
+  job                    = ping (320+80, normalize=True)
+  knockout               = none
+  bands                  = 30-80 Hz, 20-90 Hz
+  tau_GABA sweep         = [2, 3, 4, 6, 8, 12, 16, 24] ms
+  seeds                  = [200, 201, 202, 203, 204]
+  N_surr                 = 1000
+==============================================================================
+
+  tau= 2ms seed=200 rate_E=  8.6 rate_I= 55.5 | [30-80] p=0.014 pk=53.3 | [20-90] p=0.027 pk=53.3
+  tau= 2ms seed=201 rate_E=  8.6 rate_I= 54.9 | [30-80] p=0.209 pk=61.2 | [20-90] p=0.293 pk=61.2
+  tau= 2ms seed=202 rate_E=  8.3 rate_I= 54.8 | [30-80] p=0.259 pk=61.8 | [20-90] p=0.373 pk=61.8
+  tau= 2ms seed=203 rate_E=  8.4 rate_I= 55.9 | [30-80] p=0.415 pk=44.6 | [20-90] p=0.550 pk=44.6
+  tau= 2ms seed=204 rate_E=  8.4 rate_I= 54.9 | [30-80] p=0.468 pk=78.5 | [20-90] p=0.489 pk=81.8
+  tau= 3ms seed=200 rate_E=  7.1 rate_I= 40.4 | [30-80] p=0.078 pk=37.4 | [20-90] p=0.108 pk=37.4
+  tau= 3ms seed=201 rate_E=  7.0 rate_I= 39.8 | [30-80] p=0.004 pk=61.2 | [20-90] p=0.008 pk=61.2
+  tau= 3ms seed=202 rate_E=  6.8 rate_I= 39.8 | [30-80] p=0.016 pk=63.5 | [20-90] p=0.023 pk=63.5
+  tau= 3ms seed=203 rate_E=  6.9 rate_I= 40.6 | [30-80] p=0.220 pk=49.8 | [20-90] p=0.306 pk=49.8
+  tau= 3ms seed=204 rate_E=  6.9 rate_I= 39.9 | [30-80] p=0.154 pk=51.6 | [20-90] p=0.182 pk=51.6
+  tau= 4ms seed=200 rate_E=  6.3 rate_I= 32.0 | [30-80] p=0.066 pk=55.9 | [20-90] p=0.085 pk=55.9
+  tau= 4ms seed=201 rate_E=  6.2 rate_I= 31.5 | [30-80] p=0.019 pk=51.6 | [20-90] p=0.029 pk=51.6
+  tau= 4ms seed=202 rate_E=  6.0 rate_I= 31.5 | [30-80] p=0.008 pk=62.0 | [20-90] p=0.014 pk=62.0
+  tau= 4ms seed=203 rate_E=  6.1 rate_I= 32.2 | [30-80] p=0.017 pk=51.1 | [20-90] p=0.038 pk=51.1
+  tau= 4ms seed=204 rate_E=  6.1 rate_I= 31.6 | [30-80] p=0.015 pk=45.2 | [20-90] p=0.014 pk=45.2
+  tau= 6ms seed=200 rate_E=  5.4 rate_I= 23.0 | [30-80] p=0.001 pk=46.8 | [20-90] p=0.002 pk=46.8
+  tau= 6ms seed=201 rate_E=  5.3 rate_I= 22.5 | [30-80] p=0.001 pk=36.7 | [20-90] p=0.001 pk=36.7
+  tau= 6ms seed=202 rate_E=  5.1 rate_I= 22.5 | [30-80] p=0.001 pk=47.1 | [20-90] p=0.003 pk=47.1
+  tau= 6ms seed=203 rate_E=  5.2 rate_I= 23.1 | [30-80] p=0.007 pk=54.9 | [20-90] p=0.006 pk=54.9
+  tau= 6ms seed=204 rate_E=  5.2 rate_I= 22.6 | [30-80] p=0.003 pk=49.8 | [20-90] p=0.004 pk=49.8
+  tau= 8ms seed=200 rate_E=  4.9 rate_I= 18.0 | [30-80] p=0.001 pk=39.9 | [20-90] p=0.001 pk=39.9
+  tau= 8ms seed=201 rate_E=  4.8 rate_I= 17.7 | [30-80] p=0.001 pk=41.3 | [20-90] p=0.001 pk=41.3
+  tau= 8ms seed=202 rate_E=  4.6 rate_I= 17.8 | [30-80] p=0.001 pk=40.4 | [20-90] p=0.001 pk=40.4
+  tau= 8ms seed=203 rate_E=  4.7 rate_I= 18.2 | [30-80] p=0.004 pk=43.6 | [20-90] p=0.002 pk=43.6
+  tau= 8ms seed=204 rate_E=  4.7 rate_I= 17.8 | [30-80] p=0.001 pk=38.6 | [20-90] p=0.001 pk=38.6
+  tau=12ms seed=200 rate_E=  4.3 rate_I= 12.9 | [30-80] p=0.001 pk=36.7 | [20-90] p=0.001 pk=36.7
+  tau=12ms seed=201 rate_E=  4.2 rate_I= 12.6 | [30-80] p=0.001 pk=35.0 | [20-90] p=0.001 pk=35.0
+  tau=12ms seed=202 rate_E=  4.1 rate_I= 12.6 | [30-80] p=0.001 pk=31.7 | [20-90] p=0.001 pk=31.7
+  tau=12ms seed=203 rate_E=  4.1 rate_I= 13.0 | [30-80] p=0.001 pk=36.9 | [20-90] p=0.001 pk=36.9
+  tau=12ms seed=204 rate_E=  4.1 rate_I= 12.7 | [30-80] p=0.001 pk=33.4 | [20-90] p=0.001 pk=33.4
+  tau=16ms seed=200 rate_E=  3.9 rate_I= 10.2 | [30-80] p=0.002 pk=30.8 | [20-90] p=0.001 pk=28.4
+  tau=16ms seed=201 rate_E=  3.8 rate_I=  9.9 | [30-80] p=0.002 pk=35.4 | [20-90] p=0.001 pk=28.4
+  tau=16ms seed=202 rate_E=  3.7 rate_I= 10.0 | [30-80] p=0.002 pk=33.1 | [20-90] p=0.001 pk=28.1
+  tau=16ms seed=203 rate_E=  3.7 rate_I= 10.3 | [30-80] p=0.001 pk=30.5 | [20-90] p=0.001 pk=28.0
+  tau=16ms seed=204 rate_E=  3.8 rate_I= 10.1 | [30-80] p=0.001 pk=31.6 | [20-90] p=0.001 pk=31.6
+  tau=24ms seed=200 rate_E=  3.5 rate_I=  7.3 | [30-80] p=0.008 pk=32.2 | [20-90] p=0.001 pk=28.2
+  tau=24ms seed=201 rate_E=  3.4 rate_I=  7.1 | [30-80] p=0.001 pk=30.5 | [20-90] p=0.001 pk=30.5
+  tau=24ms seed=202 rate_E=  3.2 rate_I=  7.2 | [30-80] p=0.018 pk=34.9 | [20-90] p=0.001 pk=27.0
+  tau=24ms seed=203 rate_E=  3.2 rate_I=  7.4 | [30-80] p=0.002 pk=32.6 | [20-90] p=0.001 pk=26.6
+  tau=24ms seed=204 rate_E=  3.3 rate_I=  7.3 | [30-80] p=0.002 pk=31.0 | [20-90] p=0.001 pk=25.4
+
+wrote /Users/larryzhong/Desktop/Research/Hippocampus CA1/followup/ping_none.json
+Statistics: run `followup_runs.py analyze` once ping_none.json and the
+knockout file(s) exist.

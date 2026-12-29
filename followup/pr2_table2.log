@@ -1,0 +1,48 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+==============================================================================
+VERSION FINGERPRINT  —  these must match on every machine
+==============================================================================
+  spectral_null.py       sha256[:12] = 5a50478f81c8
+  ca1_v2.py              sha256[:12] = 817b29fbb9b6
+  artifact_demo.py       sha256[:12] = 3a4732283381
+  ping_scaling_test.py   sha256[:12] = b2f43bf04529
+  v1_diagnosis.py        sha256[:12] = 568c312de2b8
+  --------------------------------------------------------------------------
+  brian2                 = 2.10.1
+  numpy                  = 2.5.1
+  scipy                  = 1.18.0
+  matplotlib             = 3.11.0
+  python                 = 3.13.18
+  job                    = run2 table2 (PREREG2)
+  band                   = 20-90 Hz
+  N_surr (jitter, shift) = 2000
+==============================================================================
+
+  LIF baseline                 seed=110 rate_E=  6.7 rate_I= 35.1 pk= 37.2 obs= 7.54 p_jit=0.172 p_shift=0.133 edge=0 kdrive=None | I: pk= 43.7 p_shift=0.109
+  LIF baseline                 seed=111 rate_E=  6.9 rate_I= 33.2 pk= 35.2 obs= 8.78 p_jit=0.012 p_shift=0.007 edge=0 kdrive=None | I: pk= 35.2 p_shift=0.035
+  LIF baseline                 seed=112 rate_E=  6.6 rate_I= 32.0 pk= 38.1 obs= 7.68 p_jit=0.109 p_shift=0.079 edge=0 kdrive=None | I: pk= 38.2 p_shift=0.095
+  LIF baseline                 seed=113 rate_E=  6.7 rate_I= 35.6 pk= 39.3 obs= 8.97 p_jit=0.006 p_shift=0.004 edge=0 kdrive=None | I: pk= 27.5 p_shift=0.005
+  LIF baseline                 seed=114 rate_E=  6.2 rate_I= 32.7 pk= 46.8 obs= 9.31 p_jit=0.001 p_shift=0.002 edge=0 kdrive=None | I: pk= 46.8 p_shift=0.005
+  Sparsified -30% (uncompensat seed=110 rate_E=  8.7 rate_I= 45.3 pk= 43.7 obs= 8.78 p_jit=0.007 p_shift=0.011 edge=0 kdrive=None | I: pk= 43.7 p_shift=0.015
+  Sparsified -30% (uncompensat seed=111 rate_E= 10.5 rate_I= 45.0 pk= 41.3 obs= 9.17 p_jit=0.004 p_shift=0.007 edge=0 kdrive=None | I: pk= 41.3 p_shift=0.020
+  Sparsified -30% (uncompensat seed=112 rate_E=  9.0 rate_I= 41.2 pk= 55.3 obs= 7.60 p_jit=0.165 p_shift=0.148 edge=0 kdrive=None | I: pk= 37.1 p_shift=0.567
+  Sparsified -30% (uncompensat seed=113 rate_E=  9.5 rate_I= 46.1 pk= 37.7 obs= 7.24 p_jit=0.290 p_shift=0.282 edge=0 kdrive=None | I: pk= 34.9 p_shift=0.010
+  Sparsified -30% (uncompensat seed=114 rate_E=  8.6 rate_I= 42.8 pk= 33.0 obs= 8.00 p_jit=0.068 p_shift=0.073 edge=0 kdrive=None | I: pk= 37.2 p_shift=0.209
+  Sparsified -30% (drive-match seed=110 rate_E=  7.1 rate_I= 39.7 pk= 33.6 obs= 7.37 p_jit=0.211 p_shift=0.246 edge=0 kdrive=None | I: pk= 33.4 p_shift=0.010
+  Sparsified -30% (drive-match seed=111 rate_E=  9.1 rate_I= 39.8 pk= 49.8 obs= 6.58 p_jit=0.651 p_shift=0.748 edge=0 kdrive=None | I: pk= 31.2 p_shift=0.199
+  Sparsified -30% (drive-match seed=112 rate_E=  7.3 rate_I= 35.4 pk= 23.4 obs= 7.13 p_jit=0.308 p_shift=0.302 edge=0 kdrive=None | I: pk= 32.7 p_shift=0.348
+  Sparsified -30% (drive-match seed=113 rate_E=  7.8 rate_I= 39.7 pk= 39.8 obs= 8.74 p_jit=0.006 p_shift=0.006 edge=0 kdrive=None | I: pk= 39.8 p_shift=0.035
+  Sparsified -30% (drive-match seed=114 rate_E=  7.1 rate_I= 37.1 pk= 36.5 obs= 8.00 p_jit=0.062 p_shift=0.055 edge=0 kdrive=None | I: pk= 49.3 p_shift=0.045
+  Hybrid (HH interneurons)     seed=110 rate_E=  3.1 rate_I= 41.6 pk= 40.8 obs= 8.51 p_jit=0.013 p_shift=0.005 edge=0 kdrive=None | I: pk= 56.8 p_shift=0.582
+  Hybrid (HH interneurons)     seed=111 rate_E=  3.5 rate_I= 42.6 pk= 50.3 obs= 7.59 p_jit=0.113 p_shift=0.132 edge=0 kdrive=None | I: pk= 56.8 p_shift=0.050
+  Hybrid (HH interneurons)     seed=112 rate_E=  2.9 rate_I= 40.5 pk= 38.9 obs= 7.89 p_jit=0.049 p_shift=0.043 edge=0 kdrive=None | I: pk= 48.7 p_shift=0.333
+  Hybrid (HH interneurons)     seed=113 rate_E=  3.3 rate_I= 43.8 pk= 51.0 obs= 7.35 p_jit=0.213 p_shift=0.224 edge=0 kdrive=None | I: pk= 58.7 p_shift=0.124
+  Hybrid (HH interneurons)     seed=114 rate_E=  2.6 rate_I= 41.1 pk= 47.0 obs= 7.91 p_jit=0.036 p_shift=0.046 edge=0 kdrive=None | I: pk= 47.0 p_shift=0.483
+  Scaled 4x (drive-matched)    seed=110 rate_E=  5.7 rate_I= 26.3 pk= 40.2 obs=10.23 p_jit=0.000 p_shift=0.000 edge=0 kdrive=None | I: pk= 40.2 p_shift=0.005
+  Scaled 4x (drive-matched)    seed=111 rate_E=  5.5 rate_I= 26.4 pk= 44.9 obs= 9.88 p_jit=0.001 p_shift=0.001 edge=0 kdrive=None | I: pk= 44.9 p_shift=0.005
+  Scaled 4x (drive-matched)    seed=112 rate_E=  5.4 rate_I= 26.4 pk= 53.1 obs= 8.95 p_jit=0.012 p_shift=0.002 edge=0 kdrive=None | I: pk= 49.8 p_shift=0.010
+  Scaled 4x (drive-matched)    seed=113 rate_E=  5.3 rate_I= 26.0 pk= 56.6 obs= 8.79 p_jit=0.010 p_shift=0.003 edge=0 kdrive=None | I: pk= 58.7 p_shift=0.025
+  Scaled 4x (drive-matched)    seed=114 rate_E=  5.6 rate_I= 26.3 pk= 56.2 obs= 8.79 p_jit=0.008 p_shift=0.004 edge=0 kdrive=None | I: pk= 56.2 p_shift=0.015
+
+wrote /Users/larryzhong/Desktop/Research/Hippocampus CA1/followup/pr2_table2.json

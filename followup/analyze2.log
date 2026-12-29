@@ -1,0 +1,95 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+Frozen rules: PREREG2_shift_2026-12-12.md   band = 20-90 Hz   alpha = 0.05
+
+[none] per tau: Holm-corrected Stouffer p for each null, screens, verdict
+  tau= 2  p_jit=1.62e-01  p_shift=3.23e-02  flagged=0/5  silent=0  network_rhythm=False
+  tau= 3  p_jit=2.57e-05  p_shift=2.13e-07  flagged=0/5  silent=0  network_rhythm=True
+  tau= 4  p_jit=1.36e-06  p_shift=2.68e-08  flagged=0/5  silent=0  network_rhythm=True
+  tau= 6  p_jit=1.20e-10  p_shift=5.91e-12  flagged=0/5  silent=0  network_rhythm=True
+  tau= 8  p_jit=2.62e-12  p_shift=9.08e-13  flagged=0/5  silent=0  network_rhythm=True
+  tau=12  p_jit=7.46e-13  p_shift=7.46e-13  flagged=0/5  silent=0  network_rhythm=True
+  tau=16  p_jit=7.46e-13  p_shift=7.46e-13  flagged=0/5  silent=0  network_rhythm=True
+  tau=24  p_jit=1.63e-12  p_shift=7.46e-13  flagged=0/5  silent=0  network_rhythm=True
+  slope primary (all seeds): +0.990 +/- 0.101  R^2=0.942  p=0.00006  n=8  accepted=True
+  slope secondary (seeds with both p <= .05): +0.988 +/- 0.114  R^2=0.937  p=0.00034  n=7  accepted=True
+
+[ii] per tau: Holm-corrected Stouffer p for each null, screens, verdict
+  tau= 2  p_jit=4.11e-04  p_shift=4.23e-06  flagged=0/5  silent=0  network_rhythm=True
+  tau= 3  p_jit=3.85e-11  p_shift=2.23e-12  flagged=0/5  silent=0  network_rhythm=True
+  tau= 4  p_jit=7.46e-13  p_shift=7.46e-13  flagged=0/5  silent=0  network_rhythm=True
+  tau= 6  p_jit=7.46e-13  p_shift=7.46e-13  flagged=0/5  silent=0  network_rhythm=True
+  tau= 8  p_jit=7.46e-13  p_shift=7.46e-13  flagged=0/5  silent=0  network_rhythm=True
+  tau=12  p_jit=7.46e-13  p_shift=7.46e-13  flagged=1/5  silent=0  network_rhythm=True
+  tau=16  p_jit=5.52e-10  p_shift=6.22e-11  flagged=1/5  silent=0  network_rhythm=True
+  tau=24  p_jit=3.23e-06  p_shift=2.79e-06  flagged=0/5  silent=0  network_rhythm=True
+  slope primary (all seeds): +1.197 +/- 0.394  R^2=0.606  p=0.02290  n=8  accepted=True
+  slope secondary (seeds with both p <= .05): +1.162 +/- 0.379  R^2=0.610  p=0.02204  n=8  accepted=True
+
+[ei] per tau: Holm-corrected Stouffer p for each null, screens, verdict
+  tau= 2  p_jit=3.66e-06  p_shift=5.63e-01  flagged=0/5  silent=0  network_rhythm=False
+  tau= 3  p_jit=4.28e-04  p_shift=1.00e+00  flagged=0/5  silent=0  network_rhythm=False
+  tau= 4  p_jit=4.28e-04  p_shift=1.00e+00  flagged=0/5  silent=0  network_rhythm=False
+  tau= 6  p_jit=5.76e-05  p_shift=1.00e+00  flagged=0/5  silent=0  network_rhythm=False
+  tau= 8  p_jit=3.38e-06  p_shift=4.17e-01  flagged=0/5  silent=0  network_rhythm=False
+  tau=12  p_jit=7.39e-09  p_shift=6.02e-03  flagged=0/5  silent=0  network_rhythm=True
+  tau=16  p_jit=5.65e-04  p_shift=1.00e+00  flagged=0/5  silent=0  network_rhythm=False
+  tau=24  p_jit=3.72e-02  p_shift=1.00e+00  flagged=0/5  silent=0  network_rhythm=False
+  slope primary (all seeds): +0.804 +/- 0.176  R^2=0.776  p=0.00384  n=8  accepted=True
+  slope secondary (seeds with both p <= .05): +1.425 +/- 0.058  R^2=0.998  p=0.02585  n=3  accepted=True
+
+[small_base] per tau: Holm-corrected Stouffer p for each null, screens, verdict
+  tau= 2  p_jit=2.72e-01  p_shift=4.23e-01  flagged=0/5  silent=0  network_rhythm=False
+  tau= 3  p_jit=1.06e-04  p_shift=7.13e-05  flagged=0/5  silent=0  network_rhythm=True
+  tau= 4  p_jit=1.66e-03  p_shift=3.00e-04  flagged=0/5  silent=0  network_rhythm=True
+  tau= 6  p_jit=2.75e-07  p_shift=9.55e-08  flagged=0/5  silent=0  network_rhythm=True
+  tau= 8  p_jit=6.47e-05  p_shift=6.37e-05  flagged=0/5  silent=0  network_rhythm=True
+  tau=12  p_jit=1.66e-03  p_shift=2.70e-03  flagged=0/5  silent=0  network_rhythm=True
+  tau=16  p_jit=7.19e-02  p_shift=3.54e-01  flagged=0/5  silent=0  network_rhythm=False
+  tau=24  p_jit=4.01e-02  p_shift=4.23e-01  flagged=0/5  silent=0  network_rhythm=False
+  slope primary (all seeds): +0.070 +/- 0.154  R^2=0.033  p=0.66684  n=8  accepted=False
+  slope secondary (seeds with both p <= .05): +0.345 +/- 0.616  R^2=0.095  p=0.61402  n=5  accepted=False
+
+[small_cv] per tau: Holm-corrected Stouffer p for each null, screens, verdict
+  tau= 2  p_jit=1.30e-01  p_shift=2.00e-02  flagged=0/5  silent=0  network_rhythm=False
+  tau= 3  p_jit=2.80e-02  p_shift=9.95e-04  flagged=0/5  silent=0  network_rhythm=True
+  tau= 4  p_jit=2.44e-06  p_shift=6.11e-08  flagged=0/5  silent=0  network_rhythm=True
+  tau= 6  p_jit=7.69e-08  p_shift=3.29e-10  flagged=0/5  silent=0  network_rhythm=True
+  tau= 8  p_jit=4.21e-11  p_shift=2.11e-12  flagged=0/5  silent=0  network_rhythm=True
+  tau=12  p_jit=1.45e-12  p_shift=7.46e-13  flagged=0/5  silent=0  network_rhythm=True
+  tau=16  p_jit=4.90e-12  p_shift=1.27e-12  flagged=0/5  silent=0  network_rhythm=True
+  tau=24  p_jit=9.43e-12  p_shift=2.11e-12  flagged=0/5  silent=0  network_rhythm=True
+  slope primary (all seeds): +1.180 +/- 0.063  R^2=0.983  p=0.00000  n=8  accepted=True
+  slope secondary (seeds with both p <= .05): +1.158 +/- 0.070  R^2=0.979  p=0.00000  n=8  accepted=True
+
+A. KNOCKOUTS.  R (tau where intact is a network rhythm) = [3, 4, 6, 8, 12, 16, 24]
+   ii tau= 3  network_rhythm=True   intact margin= 1.86 dB  paired drop=-1.20 dB  -> survives
+   ii tau= 4  network_rhythm=True   intact margin= 2.24 dB  paired drop=-1.99 dB  -> survives
+   ii tau= 6  network_rhythm=True   intact margin= 2.83 dB  paired drop=-2.16 dB  -> survives
+   ii tau= 8  network_rhythm=True   intact margin= 4.35 dB  paired drop=-0.50 dB  -> survives
+   ii tau=12  network_rhythm=True   intact margin= 4.99 dB  paired drop= 0.63 dB  -> survives
+   ii tau=16  network_rhythm=True   intact margin= 4.22 dB  paired drop= 1.52 dB  -> survives
+   ii tau=24  network_rhythm=True   intact margin= 3.63 dB  paired drop= 2.41 dB  -> weakened
+   sweep verdict (ii): survives   survives=6, weakened=1, gone=0, inconclusive=0
+   ei tau= 3  network_rhythm=False  intact margin= 1.86 dB  paired drop= 1.75 dB  -> gone
+   ei tau= 4  network_rhythm=False  intact margin= 2.24 dB  paired drop= 2.22 dB  -> gone
+   ei tau= 6  network_rhythm=False  intact margin= 2.83 dB  paired drop= 2.85 dB  -> gone
+   ei tau= 8  network_rhythm=False  intact margin= 4.35 dB  paired drop= 3.92 dB  -> gone
+   ei tau=12  network_rhythm=True   intact margin= 4.99 dB  paired drop= 4.41 dB  -> weakened
+   ei tau=16  network_rhythm=False  intact margin= 4.22 dB  paired drop= 3.47 dB  -> gone
+   ei tau=24  network_rhythm=False  intact margin= 3.63 dB  paired drop= 3.59 dB  -> gone
+   sweep verdict (ei): gone   survives=0, weakened=1, gone=6, inconclusive=0
+   ATTRIBUTION: ii=survives, ei=gone -> PING
+   intact primary slope accepted: True
+
+B. JOB B (80+20).  passes = present at 6 or more of the 8 tau AND primary slope accepted
+   small_base: network rhythm at 5/8 tau, slope accepted=False  -> passes=False
+   small_cv: network rhythm at 7/8 tau, slope accepted=True  -> passes=True
+
+C. TABLE 2 (seeds 110-114; Holm over the 5 conditions, each null separately)
+   LIF baseline                     p_jit=1.86e-05  p_shift=7.03e-06  flagged=0/5  network_rhythm=True
+   Sparsified -30% (uncompensated)  p_jit=4.67e-04  p_shift=7.12e-04  flagged=0/5  network_rhythm=True
+   Sparsified -30% (drive-matched)  p_jit=1.32e-02  p_shift=1.94e-02  flagged=0/5  network_rhythm=True
+   Hybrid (HH interneurons)         p_jit=5.99e-04  p_shift=7.12e-04  flagged=0/5  network_rhythm=True
+   Scaled 4x (drive-matched)        p_jit=8.65e-09  p_shift=1.93e-10  flagged=0/5  network_rhythm=True
+   network rhythm in 5 of 5 conditions

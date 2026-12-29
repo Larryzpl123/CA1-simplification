@@ -1,0 +1,44 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+i_population_spectrum ei_current_noii (exploratory, not pre-registered); 500 surrogates per null
+  tau= 2 seed=400 rate_I= 80.9  peak  9.42 dB at  81.9 Hz  shift: margin -0.74 dB p 0.826   band 20-90: +0.08 dB p 0.373
+  tau= 2 seed=401 rate_I= 81.0  peak 10.81 dB at  85.0 Hz  shift: margin +0.71 dB p 0.158   band 20-90: +0.19 dB p 0.234
+  tau= 2 seed=402 rate_I= 81.1  peak  9.59 dB at  80.0 Hz  shift: margin -0.52 dB p 0.745   band 20-90: -0.04 dB p 0.565
+  tau= 2 seed=403 rate_I= 81.0  peak 10.32 dB at  73.4 Hz  shift: margin +0.20 dB p 0.373   band 20-90: +0.14 dB p 0.265
+  tau= 2 seed=404 rate_I= 81.1  peak 10.63 dB at  81.2 Hz  shift: margin +0.53 dB p 0.240   band 20-90: +0.13 dB p 0.265
+  tau= 3 seed=400 rate_I= 67.8  peak  9.21 dB at  68.0 Hz  shift: margin -0.16 dB p 0.549   band 20-90: +0.44 dB p 0.014
+  tau= 3 seed=401 rate_I= 67.9  peak  8.42 dB at  74.2 Hz  shift: margin -0.94 dB p 0.892   band 20-90: -0.38 dB p 0.958
+  tau= 3 seed=402 rate_I= 68.0  peak  9.28 dB at  69.2 Hz  shift: margin -0.12 dB p 0.513   band 20-90: +0.20 dB p 0.166
+  tau= 3 seed=403 rate_I= 67.9  peak  8.46 dB at  62.1 Hz  shift: margin -0.87 dB p 0.892   band 20-90: -0.10 dB p 0.679
+  tau= 3 seed=404 rate_I= 68.0  peak  8.52 dB at  73.6 Hz  shift: margin -0.80 dB p 0.858   band 20-90: +0.11 dB p 0.293
+  tau= 4 seed=400 rate_I= 67.8  peak  9.21 dB at  68.0 Hz  shift: margin -0.11 dB p 0.517   band 20-90: +0.47 dB p 0.006
+  tau= 4 seed=401 rate_I= 67.9  peak  8.42 dB at  74.2 Hz  shift: margin -0.93 dB p 0.926   band 20-90: -0.36 dB p 0.950
+  tau= 4 seed=402 rate_I= 68.0  peak  9.28 dB at  69.2 Hz  shift: margin -0.13 dB p 0.533   band 20-90: +0.19 dB p 0.162
+  tau= 4 seed=403 rate_I= 67.9  peak  8.46 dB at  62.1 Hz  shift: margin -0.85 dB p 0.886   band 20-90: -0.11 dB p 0.695
+  tau= 4 seed=404 rate_I= 68.0  peak  8.52 dB at  73.6 Hz  shift: margin -0.85 dB p 0.868   band 20-90: +0.11 dB p 0.279
+  tau= 6 seed=400 rate_I= 54.3  peak  8.15 dB at  58.7 Hz  shift: margin -0.73 dB p 0.868   band 20-90: -0.00 dB p 0.489
+  tau= 6 seed=401 rate_I= 54.4  peak  8.55 dB at  59.4 Hz  shift: margin -0.24 dB p 0.621   band 20-90: -0.14 dB p 0.802
+  tau= 6 seed=402 rate_I= 54.5  peak  7.84 dB at  66.5 Hz  shift: margin -1.03 dB p 0.950   band 20-90: -0.01 dB p 0.507
+  tau= 6 seed=403 rate_I= 54.4  peak  8.71 dB at  58.5 Hz  shift: margin -0.19 dB p 0.555   band 20-90: +0.46 dB p 0.002
+  tau= 6 seed=404 rate_I= 54.5  peak  8.71 dB at  49.8 Hz  shift: margin -0.10 dB p 0.523   band 20-90: +0.10 dB p 0.289
+  tau= 8 seed=400 rate_I= 54.3  peak  8.15 dB at  58.7 Hz  shift: margin -0.75 dB p 0.838   band 20-90: -0.02 dB p 0.517
+  tau= 8 seed=401 rate_I= 54.4  peak  8.55 dB at  59.4 Hz  shift: margin -0.32 dB p 0.641   band 20-90: -0.12 dB p 0.735
+  tau= 8 seed=402 rate_I= 54.5  peak  7.84 dB at  66.5 Hz  shift: margin -1.02 dB p 0.932   band 20-90: +0.01 dB p 0.453
+  tau= 8 seed=403 rate_I= 54.4  peak  8.71 dB at  58.5 Hz  shift: margin -0.15 dB p 0.555   band 20-90: +0.45 dB p 0.004
+  tau= 8 seed=404 rate_I= 54.5  peak  8.71 dB at  49.8 Hz  shift: margin -0.09 dB p 0.499   band 20-90: +0.09 dB p 0.301
+  tau=12 seed=400 rate_I= 47.4  peak  7.21 dB at  49.3 Hz  shift: margin -1.42 dB p 0.990   band 20-90: -0.09 dB p 0.703
+  tau=12 seed=401 rate_I= 47.5  peak  8.40 dB at  57.5 Hz  shift: margin -0.18 dB p 0.583   band 20-90: +0.11 dB p 0.240
+  tau=12 seed=402 rate_I= 47.6  peak  8.46 dB at  55.4 Hz  shift: margin -0.09 dB p 0.501   band 20-90: -0.00 dB p 0.499
+  tau=12 seed=403 rate_I= 47.5  peak  9.00 dB at  51.0 Hz  shift: margin +0.39 dB p 0.279   band 20-90: -0.04 dB p 0.563
+  tau=12 seed=404 rate_I= 47.5  peak  7.92 dB at  65.4 Hz  shift: margin -0.68 dB p 0.824   band 20-90: -0.13 dB p 0.776
+  tau=16 seed=400 rate_I= 47.4  peak  7.21 dB at  49.3 Hz  shift: margin -1.34 dB p 0.986   band 20-90: -0.08 dB p 0.687
+  tau=16 seed=401 rate_I= 47.5  peak  8.40 dB at  57.5 Hz  shift: margin -0.10 dB p 0.511   band 20-90: +0.13 dB p 0.240
+  tau=16 seed=402 rate_I= 47.6  peak  8.46 dB at  55.4 Hz  shift: margin -0.08 dB p 0.519   band 20-90: -0.02 dB p 0.533
+  tau=16 seed=403 rate_I= 47.5  peak  9.00 dB at  51.0 Hz  shift: margin +0.40 dB p 0.265   band 20-90: -0.03 dB p 0.577
+  tau=16 seed=404 rate_I= 47.5  peak  7.92 dB at  65.4 Hz  shift: margin -0.66 dB p 0.804   band 20-90: -0.14 dB p 0.766
+  tau=24 seed=400 rate_I= 40.3  peak  8.85 dB at  49.2 Hz  shift: margin +0.59 dB p 0.184   band 20-90: +0.04 dB p 0.377
+  tau=24 seed=401 rate_I= 40.4  peak  8.13 dB at  44.9 Hz  shift: margin -0.13 dB p 0.543   band 20-90: -0.31 dB p 0.964
+  tau=24 seed=402 rate_I= 40.5  peak  8.82 dB at  46.3 Hz  shift: margin +0.57 dB p 0.220   band 20-90: +0.43 dB p 0.006
+  tau=24 seed=403 rate_I= 40.4  peak  8.28 dB at  36.6 Hz  shift: margin +0.02 dB p 0.425   band 20-90: -0.06 dB p 0.637
+  tau=24 seed=404 rate_I= 40.5  peak  8.21 dB at  38.7 Hz  shift: margin -0.05 dB p 0.499   band 20-90: -0.22 dB p 0.890
+wrote /Users/larryzhong/Desktop/Research/Hippocampus CA1/followup/ipop_ei_current_noii.json

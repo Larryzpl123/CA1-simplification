@@ -1,0 +1,67 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+SENSITIVITY ANALYSIS (not pre-registered): PREREG3 conditions, seeds 400-404,
+uniform shift null versus theta-preserving shift null.
+
+[none]  runs not reproducing PREREG3: 0 of 40
+  tau= 2  shift p=1.38e-05 present=True  | shift_theta p=1.39e-05 present=True  | theta locking E pooled 0.11, per cell 0.12
+  tau= 3  shift p=1.26e-06 present=True  | shift_theta p=1.12e-06 present=True  | theta locking E pooled 0.09, per cell 0.12
+  tau= 4  shift p=3.96e-07 present=True  | shift_theta p=3.43e-07 present=True  | theta locking E pooled 0.09, per cell 0.12
+  tau= 6  shift p=9.08e-13 present=True  | shift_theta p=1.09e-12 present=True  | theta locking E pooled 0.08, per cell 0.12
+  tau= 8  shift p=9.08e-13 present=True  | shift_theta p=1.09e-12 present=True  | theta locking E pooled 0.08, per cell 0.13
+  tau=12  shift p=7.46e-13 present=True  | shift_theta p=7.46e-13 present=True  | theta locking E pooled 0.08, per cell 0.13
+  tau=16  shift p=7.46e-13 present=True  | shift_theta p=1.09e-12 present=True  | theta locking E pooled 0.08, per cell 0.14
+  tau=24  shift p=7.46e-13 present=True  | shift_theta p=7.46e-13 present=True  | theta locking E pooled 0.09, per cell 0.15
+
+[ei]  runs not reproducing PREREG3: 0 of 40
+  tau= 2  shift p=6.67e-01 present=False | shift_theta p=5.79e-01 present=False | theta locking E pooled 0.12, per cell 0.12
+  tau= 3  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.11, per cell 0.11
+  tau= 4  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.11, per cell 0.11
+  tau= 6  shift p=1.38e-03 present=True  | shift_theta p=1.08e-03 present=True  | theta locking E pooled 0.10, per cell 0.10
+  tau= 8  shift p=6.15e-03 present=True  | shift_theta p=4.12e-03 present=True  | theta locking E pooled 0.10, per cell 0.10
+  tau=12  shift p=7.05e-02 present=False | shift_theta p=8.22e-02 present=False | theta locking E pooled 0.09, per cell 0.10
+  tau=16  shift p=9.73e-01 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.10, per cell 0.10
+  tau=24  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.12, per cell 0.13
+
+[ei_poisson]  runs not reproducing PREREG3: 0 of 40
+  tau= 2  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.30, per cell 0.32
+  tau= 3  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.28, per cell 0.30
+  tau= 4  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.27, per cell 0.29
+  tau= 6  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.25, per cell 0.27
+  tau= 8  shift p=1.18e-02 present=True  | shift_theta p=2.16e-02 present=True  | theta locking E pooled 0.24, per cell 0.25
+  tau=12  shift p=2.00e-01 present=False | shift_theta p=1.52e-01 present=False | theta locking E pooled 0.23, per cell 0.25
+  tau=16  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.22, per cell 0.24
+  tau=24  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.22, per cell 0.24
+
+[ei_current]  runs not reproducing PREREG3: 0 of 40
+  tau= 2  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.31, per cell 0.33
+  tau= 3  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.28, per cell 0.30
+  tau= 4  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.29, per cell 0.32
+  tau= 6  shift p=7.44e-01 present=False | shift_theta p=7.68e-01 present=False | theta locking E pooled 0.24, per cell 0.25
+  tau= 8  shift p=7.85e-01 present=False | shift_theta p=7.94e-01 present=False | theta locking E pooled 0.23, per cell 0.25
+  tau=12  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.20, per cell 0.22
+  tau=16  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.21, per cell 0.24
+  tau=24  shift p=1.00e+00 present=False | shift_theta p=1.00e+00 present=False | theta locking E pooled 0.19, per cell 0.23
+
+[ii]  runs not reproducing PREREG3: 0 of 40
+  tau= 2  shift p=5.38e-05 present=True  | shift_theta p=3.75e-05 present=True  | theta locking E pooled 0.09, per cell 0.12
+  tau= 3  shift p=7.46e-13 present=True  | shift_theta p=9.08e-13 present=True  | theta locking E pooled 0.06, per cell 0.12
+  tau= 4  shift p=7.46e-13 present=True  | shift_theta p=7.46e-13 present=True  | theta locking E pooled 0.03, per cell 0.13
+  tau= 6  shift p=7.46e-13 present=True  | shift_theta p=7.46e-13 present=True  | theta locking E pooled 0.06, per cell 0.16
+  tau= 8  shift p=7.46e-13 present=True  | shift_theta p=7.46e-13 present=True  | theta locking E pooled 0.13, per cell 0.24
+  tau=12  shift p=7.46e-13 present=True  | shift_theta p=9.08e-13 present=True  | theta locking E pooled 0.32, per cell 0.40
+  tau=16  shift p=1.97e-12 present=True  | shift_theta p=4.43e-12 present=True  | theta locking E pooled 0.52, per cell 0.57
+  tau=24  shift p=6.12e-02 present=False | shift_theta p=2.92e-02 present=True  | theta locking E pooled 0.82, per cell 0.82
+
+VERDICTS with the uniform shift (as pre-registered).  R = [2, 3, 4, 6, 8, 12, 16, 24]
+  ei          gone         survives=0, weakened=2, gone=5, inconclusive=1
+  ei_poisson  gone         survives=0, weakened=1, gone=7, inconclusive=0
+  ei_current  gone         survives=0, weakened=0, gone=8, inconclusive=0
+  ii          survives     survives=7, weakened=0, gone=1, inconclusive=0
+
+VERDICTS with the theta-preserving shift.  R = [2, 3, 4, 6, 8, 12, 16, 24]
+  ei          gone         survives=1, weakened=1, gone=5, inconclusive=1
+  ei_poisson  gone         survives=0, weakened=1, gone=7, inconclusive=0
+  ei_current  gone         survives=0, weakened=0, gone=8, inconclusive=0
+  ii          survives     survives=7, weakened=1, gone=0, inconclusive=0
+

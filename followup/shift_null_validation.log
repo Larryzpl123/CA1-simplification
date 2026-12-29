@@ -1,0 +1,42 @@
+==============================================================================
+VERSION FINGERPRINT  —  these must match on every machine
+==============================================================================
+  spectral_null.py       sha256[:12] = 5a50478f81c8
+  ca1_v2.py              sha256[:12] = 817b29fbb9b6
+  artifact_demo.py       sha256[:12] = 3a4732283381
+  ping_scaling_test.py   sha256[:12] = b2f43bf04529
+  v1_diagnosis.py        sha256[:12] = 568c312de2b8
+  --------------------------------------------------------------------------
+  brian2                 = 2.10.1
+  numpy                  = 2.5.1
+  scipy                  = 1.18.0
+  matplotlib             = 3.11.0
+  python                 = 3.13.18
+  job                    = shift null validation (synthetic, no network)
+  datasets per scenario  = 300
+  surrogates             = 200
+  cells                  = 320
+  T (s)                  = 20.0
+  band                   = 20-90 Hz
+==============================================================================
+
+  scenario                                                          shift  shift_theta   (fraction of datasets with p < .05)
+  H0 poisson 6 Hz, theta depth 0.5                                  0.037        0.033   [339 s]
+  H0 regular 25 Hz, no theta                                        0.050        0.043   [962 s]
+  H0 regular 25 Hz, theta depth 0.3                                 0.030        0.033   [988 s]
+  H0 theta volleys, jitter 5 ms                                     0.010        0.027   [308 s]
+  H0 theta volleys, jitter 2 ms                                     0.077        0.057   [304 s]
+  H1 poisson 6 Hz theta 0.5 + 2% spikes on 40 Hz volleys            0.147        0.143   [339 s]
+  H1 regular 25 Hz + 2% spikes on 40 Hz volleys                     0.320        0.293   [963 s]
+  H1 theta volleys 5 ms + 2% spikes on 40 Hz volleys                0.413        0.510   [308 s]
+  H1 poisson 6 Hz theta 0.5 + 5% spikes on 40 Hz volleys            1.000        1.000   [339 s]
+  H1 regular 25 Hz + 5% spikes on 40 Hz volleys                     1.000        1.000   [973 s]
+  H1 theta volleys 5 ms + 5% spikes on 40 Hz volleys                1.000        1.000   [309 s]
+  H1 poisson 6 Hz theta 0.5 + 10% spikes on 40 Hz volleys           1.000        1.000   [340 s]
+  H1 regular 25 Hz + 10% spikes on 40 Hz volleys                    1.000        1.000   [964 s]
+  H1 theta volleys 5 ms + 10% spikes on 40 Hz volleys               1.000        1.000   [309 s]
+  H1 poisson 6 Hz theta 0.5 + 20% spikes on 40 Hz volleys           1.000        1.000   [340 s]
+  H1 regular 25 Hz + 20% spikes on 40 Hz volleys                    1.000        1.000   [963 s]
+  H1 theta volleys 5 ms + 20% spikes on 40 Hz volleys               1.000        1.000   [309 s]
+
+wrote /Users/larryzhong/Desktop/Research/Hippocampus CA1/followup/shift_null_validation.json

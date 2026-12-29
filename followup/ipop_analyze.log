@@ -1,0 +1,106 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+INTERNEURON POPULATION SPECTRUM (exploratory, not pre-registered). Seeds 400-404, 80 interneurons.
+peak = notched peak prominence in 20-90 Hz; margin = peak minus surrogate mean; p = Stouffer over seeds,
+then Holm over the tau values. band = 20-90 Hz power over surrogate mean. Medians over seeds.
+
+[none]  null = shift
+  tau= 2  rate_I  54.9  peak  7.42 dB at  57.6 Hz  margin +0.43 dB  Holm p 7.4e-02  no peak   band +1.95 dB (p 6.1e-11)
+  tau= 3  rate_I  40.0  peak  8.76 dB at  54.9 Hz  margin +1.86 dB  Holm p 2.2e-05  PEAK   band +2.69 dB (p 6.1e-11)
+  tau= 4  rate_I  31.6  peak  8.32 dB at  56.6 Hz  margin +1.51 dB  Holm p 2.8e-06  PEAK   band +3.37 dB (p 6.1e-11)
+  tau= 6  rate_I  22.7  peak  9.69 dB at  43.5 Hz  margin +2.89 dB  Holm p 9.0e-10  PEAK   band +4.00 dB (p 6.1e-11)
+  tau= 8  rate_I  17.9  peak 11.49 dB at  40.5 Hz  margin +4.69 dB  Holm p 4.9e-10  PEAK   band +4.30 dB (p 6.1e-11)
+  tau=12  rate_I  12.9  peak 13.24 dB at  33.6 Hz  margin +6.54 dB  Holm p 4.9e-10  PEAK   band +4.65 dB (p 6.1e-11)
+  tau=16  rate_I  10.2  peak 11.63 dB at  31.2 Hz  margin +4.94 dB  Holm p 4.9e-10  PEAK   band +4.41 dB (p 6.1e-11)
+  tau=24  rate_I   7.3  peak 10.97 dB at  26.7 Hz  margin +4.21 dB  Holm p 4.9e-10  PEAK   band +3.69 dB (p 6.1e-11)
+
+[none]  null = shift_theta
+  tau= 2  rate_I  54.9  peak  7.42 dB at  57.6 Hz  margin +0.45 dB  Holm p 6.6e-02  no peak   band +1.95 dB (p 6.1e-11)
+  tau= 3  rate_I  40.0  peak  8.76 dB at  54.9 Hz  margin +1.88 dB  Holm p 4.0e-05  PEAK   band +2.69 dB (p 6.1e-11)
+  tau= 4  rate_I  31.6  peak  8.32 dB at  56.6 Hz  margin +1.48 dB  Holm p 2.4e-06  PEAK   band +3.36 dB (p 6.1e-11)
+  tau= 6  rate_I  22.7  peak  9.69 dB at  43.5 Hz  margin +2.90 dB  Holm p 1.3e-09  PEAK   band +4.01 dB (p 6.1e-11)
+  tau= 8  rate_I  17.9  peak 11.49 dB at  40.5 Hz  margin +4.74 dB  Holm p 4.9e-10  PEAK   band +4.30 dB (p 6.1e-11)
+  tau=12  rate_I  12.9  peak 13.24 dB at  33.6 Hz  margin +6.52 dB  Holm p 4.9e-10  PEAK   band +4.64 dB (p 6.1e-11)
+  tau=16  rate_I  10.2  peak 11.63 dB at  31.2 Hz  margin +4.90 dB  Holm p 4.9e-10  PEAK   band +4.41 dB (p 6.1e-11)
+  tau=24  rate_I   7.3  peak 10.97 dB at  26.7 Hz  margin +4.25 dB  Holm p 4.9e-10  PEAK   band +3.69 dB (p 6.1e-11)
+
+[ei_poisson]  null = shift
+  tau= 2  rate_I  55.2  peak  7.52 dB at  82.4 Hz  margin +0.48 dB  Holm p 5.1e-02  no peak   band -2.81 dB (p 1.0e+00)
+  tau= 3  rate_I  40.2  peak  7.18 dB at  75.2 Hz  margin +0.35 dB  Holm p 3.0e-01  no peak   band -2.50 dB (p 1.0e+00)
+  tau= 4  rate_I  32.0  peak  6.79 dB at  72.9 Hz  margin +0.04 dB  Holm p 3.5e-01  no peak   band -1.93 dB (p 1.0e+00)
+  tau= 6  rate_I  23.0  peak  7.46 dB at  69.0 Hz  margin +0.75 dB  Holm p 7.8e-02  no peak   band -1.03 dB (p 1.0e+00)
+  tau= 8  rate_I  18.1  peak  7.41 dB at  49.2 Hz  margin +0.77 dB  Holm p 1.9e-02  PEAK   band -0.42 dB (p 1.0e+00)
+  tau=12  rate_I  13.0  peak  6.73 dB at  40.4 Hz  margin +0.14 dB  Holm p 3.5e-01  no peak   band -0.16 dB (p 8.9e-01)
+  tau=16  rate_I  10.2  peak  7.95 dB at  54.8 Hz  margin +1.35 dB  Holm p 1.3e-03  PEAK   band +0.20 dB (p 9.8e-03)
+  tau=24  rate_I   7.4  peak  7.39 dB at  42.8 Hz  margin +0.75 dB  Holm p 3.8e-02  PEAK   band +0.18 dB (p 1.3e-03)
+
+[ei_poisson]  null = shift_theta
+  tau= 2  rate_I  55.2  peak  7.52 dB at  82.4 Hz  margin +0.43 dB  Holm p 5.4e-02  no peak   band -2.80 dB (p 1.0e+00)
+  tau= 3  rate_I  40.2  peak  7.18 dB at  75.2 Hz  margin +0.37 dB  Holm p 2.9e-01  no peak   band -2.49 dB (p 1.0e+00)
+  tau= 4  rate_I  32.0  peak  6.79 dB at  72.9 Hz  margin +0.04 dB  Holm p 4.0e-01  no peak   band -1.93 dB (p 1.0e+00)
+  tau= 6  rate_I  23.0  peak  7.46 dB at  69.0 Hz  margin +0.72 dB  Holm p 8.7e-02  no peak   band -1.02 dB (p 1.0e+00)
+  tau= 8  rate_I  18.1  peak  7.41 dB at  49.2 Hz  margin +0.79 dB  Holm p 2.5e-02  PEAK   band -0.43 dB (p 1.0e+00)
+  tau=12  rate_I  13.0  peak  6.73 dB at  40.4 Hz  margin +0.05 dB  Holm p 4.0e-01  no peak   band -0.14 dB (p 8.5e-01)
+  tau=16  rate_I  10.2  peak  7.95 dB at  54.8 Hz  margin +1.31 dB  Holm p 1.4e-03  PEAK   band +0.20 dB (p 1.1e-02)
+  tau=24  rate_I   7.4  peak  7.39 dB at  42.8 Hz  margin +0.77 dB  Holm p 2.5e-02  PEAK   band +0.20 dB (p 1.4e-03)
+
+[ei_current]  null = shift
+  tau= 2  rate_I  56.0  peak  7.82 dB at  59.3 Hz  margin -0.74 dB  Holm p 1.0e+00  no peak   band -3.39 dB (p 1.0e+00)
+  tau= 3  rate_I  39.8  peak  7.04 dB at  55.1 Hz  margin -0.95 dB  Holm p 1.0e+00  no peak   band -2.67 dB (p 1.0e+00)
+  tau= 4  rate_I  34.8  peak  6.81 dB at  64.5 Hz  margin -0.83 dB  Holm p 1.0e+00  no peak   band -2.33 dB (p 1.0e+00)
+  tau= 6  rate_I  22.1  peak  7.07 dB at  57.1 Hz  margin -0.10 dB  Holm p 1.0e+00  no peak   band -1.02 dB (p 1.0e+00)
+  tau= 8  rate_I  18.5  peak  7.72 dB at  45.8 Hz  margin +0.68 dB  Holm p 3.1e-01  no peak   band -0.45 dB (p 1.0e+00)
+  tau=12  rate_I  12.6  peak  7.88 dB at  44.4 Hz  margin +0.97 dB  Holm p 1.0e-03  PEAK   band +0.08 dB (p 2.1e-01)
+  tau=16  rate_I  10.5  peak  8.05 dB at  44.7 Hz  margin +1.06 dB  Holm p 2.2e-03  PEAK   band +0.35 dB (p 4.2e-05)
+  tau=24  rate_I   7.1  peak  7.85 dB at  35.3 Hz  margin +1.02 dB  Holm p 6.7e-04  PEAK   band +0.34 dB (p 6.6e-07)
+
+[ei_current]  null = shift_theta
+  tau= 2  rate_I  56.0  peak  7.82 dB at  59.3 Hz  margin -0.70 dB  Holm p 1.0e+00  no peak   band -3.39 dB (p 1.0e+00)
+  tau= 3  rate_I  39.8  peak  7.04 dB at  55.1 Hz  margin -0.92 dB  Holm p 1.0e+00  no peak   band -2.66 dB (p 1.0e+00)
+  tau= 4  rate_I  34.8  peak  6.81 dB at  64.5 Hz  margin -0.81 dB  Holm p 1.0e+00  no peak   band -2.32 dB (p 1.0e+00)
+  tau= 6  rate_I  22.1  peak  7.07 dB at  57.1 Hz  margin -0.13 dB  Holm p 1.0e+00  no peak   band -1.02 dB (p 1.0e+00)
+  tau= 8  rate_I  18.5  peak  7.72 dB at  45.8 Hz  margin +0.64 dB  Holm p 3.3e-01  no peak   band -0.45 dB (p 1.0e+00)
+  tau=12  rate_I  12.6  peak  7.88 dB at  44.4 Hz  margin +0.96 dB  Holm p 3.4e-03  PEAK   band +0.07 dB (p 2.4e-01)
+  tau=16  rate_I  10.5  peak  8.05 dB at  44.7 Hz  margin +1.09 dB  Holm p 3.8e-03  PEAK   band +0.35 dB (p 6.4e-05)
+  tau=24  rate_I   7.1  peak  7.85 dB at  35.3 Hz  margin +1.05 dB  Holm p 6.0e-04  PEAK   band +0.34 dB (p 3.4e-07)
+
+[ei_poisson_noii]  null = shift
+  tau= 2  rate_I  80.6  peak  8.22 dB at  84.7 Hz  margin +0.15 dB  Holm p 8.5e-01  no peak   band +0.05 dB (p 2.7e-01)
+  tau= 3  rate_I  68.7  peak  7.29 dB at  63.8 Hz  margin -0.34 dB  Holm p 1.0e+00  no peak   band +0.02 dB (p 3.5e-01)
+  tau= 4  rate_I  62.3  peak  7.10 dB at  76.9 Hz  margin -0.37 dB  Holm p 1.0e+00  no peak   band -0.04 dB (p 6.5e-01)
+  tau= 6  rate_I  55.3  peak  7.44 dB at  59.3 Hz  margin +0.05 dB  Holm p 1.0e+00  no peak   band +0.10 dB (p 1.3e-01)
+  tau= 8  rate_I  51.4  peak  7.71 dB at  60.7 Hz  margin +0.44 dB  Holm p 6.0e-01  no peak   band +0.13 dB (p 7.2e-02)
+  tau=12  rate_I  46.5  peak  7.30 dB at  58.8 Hz  margin +0.01 dB  Holm p 1.0e+00  no peak   band +0.08 dB (p 2.5e-01)
+  tau=16  rate_I  43.3  peak  7.36 dB at  61.2 Hz  margin +0.07 dB  Holm p 1.0e+00  no peak   band -0.01 dB (p 4.5e-01)
+  tau=24  rate_I  39.7  peak  7.41 dB at  58.1 Hz  margin +0.19 dB  Holm p 7.3e-01  no peak   band +0.08 dB (p 3.7e-01)
+
+[ei_poisson_noii]  null = shift_theta
+  tau= 2  rate_I  80.6  peak  8.22 dB at  84.7 Hz  margin +0.23 dB  Holm p 7.5e-01  no peak   band +0.02 dB (p 3.2e-01)
+  tau= 3  rate_I  68.7  peak  7.29 dB at  63.8 Hz  margin -0.35 dB  Holm p 1.0e+00  no peak   band +0.02 dB (p 3.9e-01)
+  tau= 4  rate_I  62.3  peak  7.10 dB at  76.9 Hz  margin -0.33 dB  Holm p 1.0e+00  no peak   band -0.05 dB (p 6.0e-01)
+  tau= 6  rate_I  55.3  peak  7.44 dB at  59.3 Hz  margin +0.04 dB  Holm p 1.0e+00  no peak   band +0.09 dB (p 1.5e-01)
+  tau= 8  rate_I  51.4  peak  7.71 dB at  60.7 Hz  margin +0.41 dB  Holm p 7.3e-01  no peak   band +0.12 dB (p 7.1e-02)
+  tau=12  rate_I  46.5  peak  7.30 dB at  58.8 Hz  margin -0.01 dB  Holm p 1.0e+00  no peak   band +0.07 dB (p 3.1e-01)
+  tau=16  rate_I  43.3  peak  7.36 dB at  61.2 Hz  margin +0.14 dB  Holm p 1.0e+00  no peak   band -0.01 dB (p 4.3e-01)
+  tau=24  rate_I  39.7  peak  7.41 dB at  58.1 Hz  margin +0.15 dB  Holm p 7.3e-01  no peak   band +0.06 dB (p 4.6e-01)
+
+[ei_current_noii]  null = shift
+  tau= 2  rate_I  81.0  peak 10.32 dB at  81.2 Hz  margin +0.20 dB  Holm p 1.0e+00  no peak   band +0.13 dB (p 1.7e-01)
+  tau= 3  rate_I  67.9  peak  8.52 dB at  69.2 Hz  margin -0.80 dB  Holm p 1.0e+00  no peak   band +0.11 dB (p 2.5e-01)
+  tau= 4  rate_I  67.9  peak  8.52 dB at  69.2 Hz  margin -0.85 dB  Holm p 1.0e+00  no peak   band +0.11 dB (p 1.9e-01)
+  tau= 6  rate_I  54.4  peak  8.55 dB at  58.7 Hz  margin -0.24 dB  Holm p 1.0e+00  no peak   band -0.00 dB (p 1.2e-01)
+  tau= 8  rate_I  54.4  peak  8.55 dB at  58.7 Hz  margin -0.32 dB  Holm p 1.0e+00  no peak   band +0.01 dB (p 1.2e-01)
+  tau=12  rate_I  47.5  peak  8.40 dB at  55.4 Hz  margin -0.18 dB  Holm p 1.0e+00  no peak   band -0.04 dB (p 6.3e-01)
+  tau=16  rate_I  47.5  peak  8.40 dB at  55.4 Hz  margin -0.10 dB  Holm p 1.0e+00  no peak   band -0.03 dB (p 6.4e-01)
+  tau=24  rate_I  40.4  peak  8.28 dB at  44.9 Hz  margin +0.02 dB  Holm p 1.0e+00  no peak   band -0.06 dB (p 6.0e-01)
+
+[ei_current_noii]  null = shift_theta
+  tau= 2  rate_I  81.0  peak 10.32 dB at  81.2 Hz  margin +0.18 dB  Holm p 1.0e+00  no peak   band +0.14 dB (p 1.7e-01)
+  tau= 3  rate_I  67.9  peak  8.52 dB at  69.2 Hz  margin -0.83 dB  Holm p 1.0e+00  no peak   band +0.11 dB (p 2.6e-01)
+  tau= 4  rate_I  67.9  peak  8.52 dB at  69.2 Hz  margin -0.77 dB  Holm p 1.0e+00  no peak   band +0.09 dB (p 3.0e-01)
+  tau= 6  rate_I  54.4  peak  8.55 dB at  58.7 Hz  margin -0.25 dB  Holm p 1.0e+00  no peak   band +0.01 dB (p 1.7e-01)
+  tau= 8  rate_I  54.4  peak  8.55 dB at  58.7 Hz  margin -0.29 dB  Holm p 1.0e+00  no peak   band -0.00 dB (p 2.4e-01)
+  tau=12  rate_I  47.5  peak  8.40 dB at  55.4 Hz  margin -0.11 dB  Holm p 1.0e+00  no peak   band -0.03 dB (p 5.9e-01)
+  tau=16  rate_I  47.5  peak  8.40 dB at  55.4 Hz  margin -0.15 dB  Holm p 1.0e+00  no peak   band -0.04 dB (p 6.3e-01)
+  tau=24  rate_I  40.4  peak  8.28 dB at  44.9 Hz  margin -0.02 dB  Holm p 1.0e+00  no peak   band -0.07 dB (p 6.8e-01)
+

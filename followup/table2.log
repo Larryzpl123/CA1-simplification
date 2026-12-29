@@ -1,0 +1,42 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+==============================================================================
+VERSION FINGERPRINT  —  these must match on every machine
+==============================================================================
+  spectral_null.py       sha256[:12] = 5a50478f81c8
+  ca1_v2.py              sha256[:12] = 817b29fbb9b6
+  artifact_demo.py       sha256[:12] = 3a4732283381
+  ping_scaling_test.py   sha256[:12] = b2f43bf04529
+  v1_diagnosis.py        sha256[:12] = 568c312de2b8
+  --------------------------------------------------------------------------
+  brian2                 = 2.10.1
+  numpy                  = 2.5.1
+  scipy                  = 1.18.0
+  matplotlib             = 3.11.0
+  python                 = 3.13.18
+  job                    = table2 per-seed gamma p (frozen rules F)
+  seeds                  = [100, 101, 102, 103, 104]
+  N_surr                 = 2000
+  combine                = stouffer (after clip to N/(N+1))
+  correct                = holm over the 5 conditions
+==============================================================================
+
+  LIF baseline                     per-seed p [0.2819, 0.002, 0.0135, 0.0205, 0.2089] | median 0.020 | stouffer 6.92e-05
+  Sparsified -30% (uncompensated)  per-seed p [0.0185, 0.1539, 0.0735, 0.002, 0.1524] | median 0.073 | stouffer 7.73e-05
+  Sparsified -30% (drive-matched)  per-seed p [0.035, 0.1564, 0.0285, 0.1329, 0.0755] | median 0.075 | stouffer 5.71e-04
+  Hybrid (HH interneurons)         per-seed p [0.057, 0.1029, 0.2089, 0.1709, 0.0305] | median 0.103 | stouffer 1.88e-03
+  Scaled 4x (drive-matched)        per-seed p [0.004, 0.0045, 0.0035, 0.004, 0.004] | median 0.004 | stouffer 1.49e-09
+
+  condition                         median    stouffer        holm   sig
+  LIF baseline                       0.020    6.92e-05    2.77e-04  True
+  Sparsified -30% (uncompensated)    0.073    7.73e-05    2.77e-04  True
+  Sparsified -30% (drive-matched)    0.075    5.71e-04    1.14e-03  True
+  Hybrid (HH interneurons)           0.103    1.88e-03    1.88e-03  True
+  Scaled 4x (drive-matched)          0.004    1.49e-09    7.45e-09  True
+
+  significant conditions: 5 of 5
+
+Archived medians (another noise realization, for reference only):
+.011, .073, .133, .103, .001 (log lines 454-458).
+This job re-reports the null-alone p; Table 2's verdict column also uses
+the screens (is_rhythm), which this job does not change.

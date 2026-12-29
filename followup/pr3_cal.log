@@ -1,0 +1,32 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+==============================================================================
+VERSION FINGERPRINT  —  these must match on every machine
+==============================================================================
+  spectral_null.py       sha256[:12] = 5a50478f81c8
+  ca1_v2.py              sha256[:12] = 817b29fbb9b6
+  artifact_demo.py       sha256[:12] = 3a4732283381
+  ping_scaling_test.py   sha256[:12] = b2f43bf04529
+  v1_diagnosis.py        sha256[:12] = 568c312de2b8
+  --------------------------------------------------------------------------
+  brian2                 = 2.10.1
+  numpy                  = 2.5.1
+  scipy                  = 1.18.0
+  matplotlib             = 3.11.0
+  python                 = 3.13.18
+  job                    = cal3 (PREREG3 calibration, simulation only)
+  seeds                  = [390, 391, 392, 393, 394]
+  bracket                = 120-480 pA
+  tolerance              = 0.1
+  max steps              = 12
+==============================================================================
+  tau= 2ms target rate_I= 55.2  [ 480.0pA-> 83.3] [ 300.0pA-> 46.2] [ 390.0pA-> 65.0] [ 345.0pA-> 55.6]  I*=345.0 pA
+  tau= 3ms target rate_I= 40.1  [ 480.0pA-> 71.8] [ 300.0pA-> 39.5]  I*=300.0 pA
+  tau= 4ms target rate_I= 31.7  [ 480.0pA-> 62.9] [ 300.0pA-> 34.5]  I*=300.0 pA
+  tau= 6ms target rate_I= 22.6  [ 480.0pA-> 50.2] [ 300.0pA-> 27.6] [ 210.0pA-> 16.2] [ 255.0pA-> 21.9]  I*=255.0 pA
+  tau= 8ms target rate_I= 17.8  [ 480.0pA-> 41.9] [ 300.0pA-> 23.1] [ 210.0pA-> 13.7] [ 255.0pA-> 18.4]  I*=255.0 pA
+  tau=12ms target rate_I= 12.7  [ 480.0pA-> 31.9] [ 300.0pA-> 17.7] [ 210.0pA-> 10.6] [ 255.0pA-> 14.2] [ 232.5pA-> 12.4]  I*=232.5 pA
+  tau=16ms target rate_I= 10.0  [ 480.0pA-> 26.3] [ 300.0pA-> 14.6] [ 210.0pA->  8.9] [ 255.0pA-> 11.7] [ 232.5pA-> 10.3]  I*=232.5 pA
+  tau=24ms target rate_I=  7.1  [ 480.0pA-> 20.3] [ 300.0pA-> 11.4] [ 210.0pA->  6.9]  I*=210.0 pA
+
+wrote /Users/larryzhong/Desktop/Research/Hippocampus CA1/followup/pr3_cal.json

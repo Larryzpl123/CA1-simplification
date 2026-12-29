@@ -1,0 +1,165 @@
+  spectral_null.py   5a50478f81c8  OK
+  ca1_v2.py          817b29fbb9b6  OK
+BROADBAND RESIDUAL (exploratory, not pre-registered). Seeds 400-404.
+Each cell: median over seeds of (observed band power / surrogate mean) in dB; Stouffer p across seeds.
+
+[none]  null = shift   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E   8.4   20-30 Hz -3.89 dB (p 1.0e+00)   30-45 Hz -0.26 dB (p 9.7e-01)   45-90 Hz +3.41 dB (p 6.1e-11)   20-90 Hz +2.15 dB (p 6.1e-11)
+  tau= 3  rate_E   6.9   20-30 Hz -3.58 dB (p 1.0e+00)   30-45 Hz +1.31 dB (p 3.6e-09)   45-90 Hz +3.97 dB (p 6.1e-11)   20-90 Hz +2.84 dB (p 6.1e-11)
+  tau= 4  rate_E   6.1   20-30 Hz -2.41 dB (p 1.0e+00)   30-45 Hz +2.38 dB (p 6.1e-11)   45-90 Hz +4.32 dB (p 6.1e-11)   20-90 Hz +3.34 dB (p 6.1e-11)
+  tau= 6  rate_E   5.2   20-30 Hz -1.19 dB (p 1.0e+00)   30-45 Hz +4.28 dB (p 6.1e-11)   45-90 Hz +4.02 dB (p 6.1e-11)   20-90 Hz +3.61 dB (p 6.1e-11)
+  tau= 8  rate_E   4.7   20-30 Hz +0.59 dB (p 3.4e-02)   30-45 Hz +5.58 dB (p 6.1e-11)   45-90 Hz +3.39 dB (p 6.1e-11)   20-90 Hz +3.59 dB (p 6.1e-11)
+  tau=12  rate_E   4.1   20-30 Hz +2.66 dB (p 6.1e-11)   30-45 Hz +6.33 dB (p 6.1e-11)   45-90 Hz +2.20 dB (p 6.1e-11)   20-90 Hz +3.58 dB (p 6.1e-11)
+  tau=16  rate_E   3.8   20-30 Hz +4.39 dB (p 6.1e-11)   30-45 Hz +5.67 dB (p 6.1e-11)   45-90 Hz +1.77 dB (p 6.1e-11)   20-90 Hz +3.26 dB (p 6.1e-11)
+  tau=24  rate_E   3.3   20-30 Hz +5.31 dB (p 6.1e-11)   30-45 Hz +3.81 dB (p 6.1e-11)   45-90 Hz +1.15 dB (p 6.1e-11)   20-90 Hz +2.59 dB (p 6.1e-11)
+
+[none]  null = shift_theta   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E   8.4   20-30 Hz -3.87 dB (p 1.0e+00)   30-45 Hz -0.30 dB (p 9.8e-01)   45-90 Hz +3.40 dB (p 6.1e-11)   20-90 Hz +2.15 dB (p 6.1e-11)
+  tau= 3  rate_E   6.9   20-30 Hz -3.60 dB (p 1.0e+00)   30-45 Hz +1.32 dB (p 3.8e-09)   45-90 Hz +3.97 dB (p 6.1e-11)   20-90 Hz +2.83 dB (p 6.1e-11)
+  tau= 4  rate_E   6.1   20-30 Hz -2.43 dB (p 1.0e+00)   30-45 Hz +2.36 dB (p 6.1e-11)   45-90 Hz +4.31 dB (p 6.1e-11)   20-90 Hz +3.35 dB (p 6.1e-11)
+  tau= 6  rate_E   5.2   20-30 Hz -1.21 dB (p 1.0e+00)   30-45 Hz +4.26 dB (p 6.1e-11)   45-90 Hz +4.04 dB (p 6.1e-11)   20-90 Hz +3.61 dB (p 6.1e-11)
+  tau= 8  rate_E   4.7   20-30 Hz +0.64 dB (p 2.6e-02)   30-45 Hz +5.59 dB (p 6.1e-11)   45-90 Hz +3.38 dB (p 6.1e-11)   20-90 Hz +3.61 dB (p 6.1e-11)
+  tau=12  rate_E   4.1   20-30 Hz +2.66 dB (p 6.1e-11)   30-45 Hz +6.35 dB (p 6.1e-11)   45-90 Hz +2.20 dB (p 6.1e-11)   20-90 Hz +3.59 dB (p 6.1e-11)
+  tau=16  rate_E   3.8   20-30 Hz +4.39 dB (p 6.1e-11)   30-45 Hz +5.64 dB (p 6.1e-11)   45-90 Hz +1.81 dB (p 6.1e-11)   20-90 Hz +3.26 dB (p 6.1e-11)
+  tau=24  rate_E   3.3   20-30 Hz +5.29 dB (p 6.1e-11)   30-45 Hz +3.78 dB (p 6.1e-11)   45-90 Hz +1.17 dB (p 6.1e-11)   20-90 Hz +2.59 dB (p 6.1e-11)
+
+[ei]  null = shift   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E  30.9   20-30 Hz +2.28 dB (p 1.8e-10)   30-45 Hz +1.40 dB (p 6.1e-11)   45-90 Hz +0.61 dB (p 3.7e-09)   20-90 Hz +1.02 dB (p 6.1e-11)
+  tau= 3  rate_E  29.6   20-30 Hz +3.18 dB (p 6.1e-11)   30-45 Hz +1.96 dB (p 6.1e-11)   45-90 Hz +0.98 dB (p 6.1e-11)   20-90 Hz +1.36 dB (p 6.1e-11)
+  tau= 4  rate_E  28.6   20-30 Hz +3.57 dB (p 6.1e-11)   30-45 Hz +2.47 dB (p 6.1e-11)   45-90 Hz +0.98 dB (p 6.1e-11)   20-90 Hz +1.65 dB (p 6.1e-11)
+  tau= 6  rate_E  27.0   20-30 Hz +4.55 dB (p 6.1e-11)   30-45 Hz +3.11 dB (p 6.1e-11)   45-90 Hz +0.90 dB (p 6.1e-11)   20-90 Hz +2.03 dB (p 6.1e-11)
+  tau= 8  rate_E  25.6   20-30 Hz +5.06 dB (p 6.1e-11)   30-45 Hz +3.23 dB (p 6.1e-11)   45-90 Hz +0.82 dB (p 2.4e-10)   20-90 Hz +2.19 dB (p 6.1e-11)
+  tau=12  rate_E  23.5   20-30 Hz +5.35 dB (p 6.1e-11)   30-45 Hz +2.71 dB (p 6.1e-11)   45-90 Hz +0.70 dB (p 5.7e-08)   20-90 Hz +2.15 dB (p 6.1e-11)
+  tau=16  rate_E  21.9   20-30 Hz +5.59 dB (p 6.1e-11)   30-45 Hz +2.26 dB (p 6.1e-11)   45-90 Hz +0.59 dB (p 9.6e-09)   20-90 Hz +1.95 dB (p 6.1e-11)
+  tau=24  rate_E  19.3   20-30 Hz +4.69 dB (p 6.1e-11)   30-45 Hz +1.75 dB (p 2.4e-10)   45-90 Hz +0.53 dB (p 7.4e-07)   20-90 Hz +1.65 dB (p 6.1e-11)
+
+[ei]  null = shift_theta   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E  30.9   20-30 Hz +2.31 dB (p 1.2e-10)   30-45 Hz +1.36 dB (p 6.1e-11)   45-90 Hz +0.61 dB (p 7.0e-09)   20-90 Hz +1.02 dB (p 6.1e-11)
+  tau= 3  rate_E  29.6   20-30 Hz +3.15 dB (p 6.1e-11)   30-45 Hz +1.95 dB (p 6.1e-11)   45-90 Hz +1.00 dB (p 1.2e-10)   20-90 Hz +1.38 dB (p 6.1e-11)
+  tau= 4  rate_E  28.6   20-30 Hz +3.57 dB (p 6.1e-11)   30-45 Hz +2.49 dB (p 6.1e-11)   45-90 Hz +0.98 dB (p 6.1e-11)   20-90 Hz +1.65 dB (p 6.1e-11)
+  tau= 6  rate_E  27.0   20-30 Hz +4.50 dB (p 6.1e-11)   30-45 Hz +3.13 dB (p 6.1e-11)   45-90 Hz +0.91 dB (p 6.1e-11)   20-90 Hz +2.04 dB (p 6.1e-11)
+  tau= 8  rate_E  25.6   20-30 Hz +5.04 dB (p 6.1e-11)   30-45 Hz +3.23 dB (p 6.1e-11)   45-90 Hz +0.80 dB (p 1.2e-10)   20-90 Hz +2.19 dB (p 6.1e-11)
+  tau=12  rate_E  23.5   20-30 Hz +5.34 dB (p 6.1e-11)   30-45 Hz +2.68 dB (p 6.1e-11)   45-90 Hz +0.72 dB (p 1.1e-07)   20-90 Hz +2.14 dB (p 6.1e-11)
+  tau=16  rate_E  21.9   20-30 Hz +5.60 dB (p 6.1e-11)   30-45 Hz +2.24 dB (p 6.1e-11)   45-90 Hz +0.62 dB (p 7.1e-09)   20-90 Hz +1.97 dB (p 6.1e-11)
+  tau=24  rate_E  19.3   20-30 Hz +4.68 dB (p 6.1e-11)   30-45 Hz +1.77 dB (p 5.0e-10)   45-90 Hz +0.54 dB (p 2.5e-06)   20-90 Hz +1.65 dB (p 6.1e-11)
+
+[ei_poisson]  null = shift   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E   8.9   20-30 Hz +1.14 dB (p 3.7e-09)   30-45 Hz +1.02 dB (p 2.7e-07)   45-90 Hz +0.94 dB (p 1.2e-10)   20-90 Hz +1.02 dB (p 6.1e-11)
+  tau= 3  rate_E   7.2   20-30 Hz +1.51 dB (p 9.6e-10)   30-45 Hz +1.39 dB (p 6.1e-11)   45-90 Hz +1.29 dB (p 6.1e-11)   20-90 Hz +1.29 dB (p 6.1e-11)
+  tau= 4  rate_E   6.3   20-30 Hz +1.95 dB (p 6.1e-11)   30-45 Hz +1.69 dB (p 6.1e-11)   45-90 Hz +1.16 dB (p 6.1e-11)   20-90 Hz +1.35 dB (p 6.1e-11)
+  tau= 6  rate_E   5.2   20-30 Hz +2.52 dB (p 6.1e-11)   30-45 Hz +1.49 dB (p 6.1e-11)   45-90 Hz +0.91 dB (p 6.1e-11)   20-90 Hz +1.26 dB (p 6.1e-11)
+  tau= 8  rate_E   4.6   20-30 Hz +2.73 dB (p 6.1e-11)   30-45 Hz +1.82 dB (p 6.1e-11)   45-90 Hz +0.69 dB (p 1.4e-09)   20-90 Hz +1.27 dB (p 6.1e-11)
+  tau=12  rate_E   4.0   20-30 Hz +2.47 dB (p 6.1e-11)   30-45 Hz +1.67 dB (p 6.1e-11)   45-90 Hz +0.37 dB (p 2.0e-05)   20-90 Hz +1.05 dB (p 6.1e-11)
+  tau=16  rate_E   3.7   20-30 Hz +2.22 dB (p 6.1e-11)   30-45 Hz +1.45 dB (p 6.1e-11)   45-90 Hz +0.30 dB (p 3.1e-05)   20-90 Hz +0.88 dB (p 6.1e-11)
+  tau=24  rate_E   3.3   20-30 Hz +1.75 dB (p 6.1e-11)   30-45 Hz +0.77 dB (p 4.5e-08)   45-90 Hz +0.09 dB (p 3.0e-01)   20-90 Hz +0.55 dB (p 3.3e-09)
+
+[ei_poisson]  null = shift_theta   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E   8.9   20-30 Hz +1.11 dB (p 2.3e-09)   30-45 Hz +1.03 dB (p 1.3e-06)   45-90 Hz +0.92 dB (p 6.1e-11)   20-90 Hz +1.01 dB (p 6.1e-11)
+  tau= 3  rate_E   7.2   20-30 Hz +1.51 dB (p 4.6e-09)   30-45 Hz +1.41 dB (p 6.1e-11)   45-90 Hz +1.30 dB (p 6.1e-11)   20-90 Hz +1.29 dB (p 6.1e-11)
+  tau= 4  rate_E   6.3   20-30 Hz +1.94 dB (p 6.1e-11)   30-45 Hz +1.67 dB (p 6.1e-11)   45-90 Hz +1.17 dB (p 6.1e-11)   20-90 Hz +1.35 dB (p 6.1e-11)
+  tau= 6  rate_E   5.2   20-30 Hz +2.56 dB (p 6.1e-11)   30-45 Hz +1.49 dB (p 2.3e-10)   45-90 Hz +0.91 dB (p 6.1e-11)   20-90 Hz +1.26 dB (p 6.1e-11)
+  tau= 8  rate_E   4.6   20-30 Hz +2.70 dB (p 6.1e-11)   30-45 Hz +1.82 dB (p 6.1e-11)   45-90 Hz +0.71 dB (p 9.4e-10)   20-90 Hz +1.27 dB (p 6.1e-11)
+  tau=12  rate_E   4.0   20-30 Hz +2.50 dB (p 6.1e-11)   30-45 Hz +1.66 dB (p 1.2e-10)   45-90 Hz +0.39 dB (p 1.3e-05)   20-90 Hz +1.04 dB (p 6.1e-11)
+  tau=16  rate_E   3.7   20-30 Hz +2.20 dB (p 6.1e-11)   30-45 Hz +1.43 dB (p 3.6e-10)   45-90 Hz +0.31 dB (p 3.2e-05)   20-90 Hz +0.89 dB (p 6.1e-11)
+  tau=24  rate_E   3.3   20-30 Hz +1.77 dB (p 6.1e-11)   30-45 Hz +0.75 dB (p 2.3e-07)   45-90 Hz +0.10 dB (p 2.6e-01)   20-90 Hz +0.55 dB (p 3.3e-09)
+
+[ei_current]  null = shift   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E   8.4   20-30 Hz +0.17 dB (p 2.3e-02)   30-45 Hz +0.85 dB (p 3.7e-08)   45-90 Hz +1.20 dB (p 6.1e-11)   20-90 Hz +1.06 dB (p 6.1e-11)
+  tau= 3  rate_E   7.3   20-30 Hz +1.09 dB (p 1.6e-07)   30-45 Hz +1.22 dB (p 1.2e-10)   45-90 Hz +1.42 dB (p 6.1e-11)   20-90 Hz +1.30 dB (p 6.1e-11)
+  tau= 4  rate_E   4.7   20-30 Hz +1.15 dB (p 1.1e-07)   30-45 Hz +1.25 dB (p 3.5e-08)   45-90 Hz +0.90 dB (p 6.1e-11)   20-90 Hz +0.97 dB (p 6.1e-11)
+  tau= 6  rate_E   5.8   20-30 Hz +1.51 dB (p 6.3e-10)   30-45 Hz +2.10 dB (p 6.1e-11)   45-90 Hz +1.02 dB (p 6.1e-11)   20-90 Hz +1.47 dB (p 6.1e-11)
+  tau= 8  rate_E   4.1   20-30 Hz +1.70 dB (p 1.2e-10)   30-45 Hz +1.49 dB (p 6.1e-11)   45-90 Hz +0.76 dB (p 1.1e-09)   20-90 Hz +1.10 dB (p 6.1e-11)
+  tau=12  rate_E   4.3   20-30 Hz +2.68 dB (p 6.1e-11)   30-45 Hz +1.53 dB (p 6.1e-11)   45-90 Hz +0.64 dB (p 9.4e-08)   20-90 Hz +1.15 dB (p 6.1e-11)
+  tau=16  rate_E   3.3   20-30 Hz +1.78 dB (p 1.2e-10)   30-45 Hz +0.94 dB (p 3.0e-09)   45-90 Hz +0.36 dB (p 1.5e-03)   20-90 Hz +0.65 dB (p 6.1e-11)
+  tau=24  rate_E   3.7   20-30 Hz +1.56 dB (p 6.1e-11)   30-45 Hz +0.76 dB (p 6.9e-08)   45-90 Hz +0.28 dB (p 1.1e-03)   20-90 Hz +0.68 dB (p 6.1e-11)
+
+[ei_current]  null = shift_theta   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E   8.4   20-30 Hz +0.14 dB (p 3.9e-02)   30-45 Hz +0.82 dB (p 2.0e-07)   45-90 Hz +1.19 dB (p 6.1e-11)   20-90 Hz +1.05 dB (p 6.1e-11)
+  tau= 3  rate_E   7.3   20-30 Hz +1.10 dB (p 6.2e-07)   30-45 Hz +1.23 dB (p 6.1e-11)   45-90 Hz +1.40 dB (p 6.1e-11)   20-90 Hz +1.30 dB (p 6.1e-11)
+  tau= 4  rate_E   4.7   20-30 Hz +1.15 dB (p 1.7e-07)   30-45 Hz +1.22 dB (p 5.0e-08)   45-90 Hz +0.91 dB (p 6.1e-11)   20-90 Hz +0.97 dB (p 6.1e-11)
+  tau= 6  rate_E   5.8   20-30 Hz +1.50 dB (p 1.8e-10)   30-45 Hz +2.06 dB (p 6.1e-11)   45-90 Hz +1.00 dB (p 6.1e-11)   20-90 Hz +1.48 dB (p 6.1e-11)
+  tau= 8  rate_E   4.1   20-30 Hz +1.70 dB (p 6.1e-11)   30-45 Hz +1.50 dB (p 6.1e-11)   45-90 Hz +0.76 dB (p 3.6e-10)   20-90 Hz +1.10 dB (p 6.1e-11)
+  tau=12  rate_E   4.3   20-30 Hz +2.70 dB (p 6.1e-11)   30-45 Hz +1.50 dB (p 6.1e-11)   45-90 Hz +0.64 dB (p 1.7e-07)   20-90 Hz +1.15 dB (p 6.1e-11)
+  tau=16  rate_E   3.3   20-30 Hz +1.75 dB (p 6.1e-11)   30-45 Hz +0.97 dB (p 5.3e-09)   45-90 Hz +0.35 dB (p 3.2e-03)   20-90 Hz +0.65 dB (p 1.2e-10)
+  tau=24  rate_E   3.7   20-30 Hz +1.54 dB (p 6.1e-11)   30-45 Hz +0.78 dB (p 1.3e-07)   45-90 Hz +0.27 dB (p 5.5e-03)   20-90 Hz +0.68 dB (p 1.2e-10)
+
+[ii]  null = shift   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E   6.1   20-30 Hz -3.55 dB (p 1.0e+00)   30-45 Hz +0.68 dB (p 6.1e-06)   45-90 Hz +4.74 dB (p 6.1e-11)   20-90 Hz +3.43 dB (p 6.1e-11)
+  tau= 3  rate_E   4.2   20-30 Hz -2.21 dB (p 1.0e+00)   30-45 Hz +3.96 dB (p 6.1e-11)   45-90 Hz +5.13 dB (p 6.1e-11)   20-90 Hz +4.32 dB (p 6.1e-11)
+  tau= 4  rate_E   3.2   20-30 Hz -0.04 dB (p 7.3e-01)   30-45 Hz +6.65 dB (p 6.1e-11)   45-90 Hz +4.08 dB (p 6.1e-11)   20-90 Hz +4.45 dB (p 6.1e-11)
+  tau= 6  rate_E   2.0   20-30 Hz +4.33 dB (p 6.1e-11)   30-45 Hz +7.22 dB (p 6.1e-11)   45-90 Hz +2.34 dB (p 6.1e-11)   20-90 Hz +4.25 dB (p 6.1e-11)
+  tau= 8  rate_E   1.4   20-30 Hz +7.12 dB (p 6.1e-11)   30-45 Hz +5.06 dB (p 6.1e-11)   45-90 Hz +2.04 dB (p 6.1e-11)   20-90 Hz +4.03 dB (p 6.1e-11)
+  tau=12  rate_E   0.8   20-30 Hz +6.02 dB (p 6.1e-11)   30-45 Hz +2.75 dB (p 6.1e-11)   45-90 Hz +1.16 dB (p 6.1e-11)   20-90 Hz +2.78 dB (p 6.1e-11)
+  tau=16  rate_E   0.5   20-30 Hz +4.54 dB (p 6.1e-11)   30-45 Hz +2.03 dB (p 6.1e-11)   45-90 Hz +0.61 dB (p 4.1e-07)   20-90 Hz +1.75 dB (p 6.1e-11)
+  tau=24  rate_E   0.2   20-30 Hz +3.33 dB (p 6.1e-11)   30-45 Hz +1.94 dB (p 6.1e-11)   45-90 Hz +0.73 dB (p 3.4e-10)   20-90 Hz +1.32 dB (p 6.1e-11)
+
+[ii]  null = shift_theta   not reproducing PREREG3: 0 of 40
+  tau= 2  rate_E   6.1   20-30 Hz -3.53 dB (p 1.0e+00)   30-45 Hz +0.66 dB (p 6.5e-06)   45-90 Hz +4.74 dB (p 6.1e-11)   20-90 Hz +3.42 dB (p 6.1e-11)
+  tau= 3  rate_E   4.2   20-30 Hz -2.21 dB (p 1.0e+00)   30-45 Hz +3.95 dB (p 6.1e-11)   45-90 Hz +5.13 dB (p 6.1e-11)   20-90 Hz +4.32 dB (p 6.1e-11)
+  tau= 4  rate_E   3.2   20-30 Hz -0.04 dB (p 7.1e-01)   30-45 Hz +6.63 dB (p 6.1e-11)   45-90 Hz +4.07 dB (p 6.1e-11)   20-90 Hz +4.45 dB (p 6.1e-11)
+  tau= 6  rate_E   2.0   20-30 Hz +4.31 dB (p 6.1e-11)   30-45 Hz +7.18 dB (p 6.1e-11)   45-90 Hz +2.34 dB (p 6.1e-11)   20-90 Hz +4.25 dB (p 6.1e-11)
+  tau= 8  rate_E   1.4   20-30 Hz +7.17 dB (p 6.1e-11)   30-45 Hz +5.08 dB (p 6.1e-11)   45-90 Hz +2.04 dB (p 6.1e-11)   20-90 Hz +4.04 dB (p 6.1e-11)
+  tau=12  rate_E   0.8   20-30 Hz +6.00 dB (p 6.1e-11)   30-45 Hz +2.75 dB (p 6.1e-11)   45-90 Hz +1.15 dB (p 6.1e-11)   20-90 Hz +2.78 dB (p 6.1e-11)
+  tau=16  rate_E   0.5   20-30 Hz +4.55 dB (p 6.1e-11)   30-45 Hz +2.00 dB (p 6.1e-11)   45-90 Hz +0.59 dB (p 3.6e-06)   20-90 Hz +1.73 dB (p 6.1e-11)
+  tau=24  rate_E   0.2   20-30 Hz +3.32 dB (p 6.1e-11)   30-45 Hz +2.01 dB (p 5.0e-10)   45-90 Hz +0.73 dB (p 1.6e-06)   20-90 Hz +1.31 dB (p 6.1e-11)
+
+[ei_poisson_noie]  null = shift   not reproducing PREREG3: n/a
+  tau= 2  rate_E  34.7 rate_I  55.2   20-30 Hz +0.29 dB (p 1.9e-02)   30-45 Hz +0.13 dB (p 2.0e-01)   45-90 Hz +0.02 dB (p 1.9e-01)   20-90 Hz +0.14 dB (p 5.3e-02)
+  tau= 3  rate_E  34.7 rate_I  40.2   20-30 Hz +0.30 dB (p 1.7e-02)   30-45 Hz +0.11 dB (p 2.1e-01)   45-90 Hz +0.02 dB (p 2.0e-01)   20-90 Hz +0.15 dB (p 7.3e-02)
+  tau= 4  rate_E  34.7 rate_I  32.0   20-30 Hz +0.27 dB (p 2.6e-02)   30-45 Hz +0.13 dB (p 2.0e-01)   45-90 Hz +0.04 dB (p 1.8e-01)   20-90 Hz +0.17 dB (p 4.7e-02)
+  tau= 6  rate_E  34.7 rate_I  23.0   20-30 Hz +0.29 dB (p 1.7e-02)   30-45 Hz +0.13 dB (p 1.6e-01)   45-90 Hz +0.01 dB (p 2.3e-01)   20-90 Hz +0.14 dB (p 6.8e-02)
+  tau= 8  rate_E  34.7 rate_I  18.1   20-30 Hz +0.31 dB (p 1.1e-02)   30-45 Hz +0.14 dB (p 1.9e-01)   45-90 Hz -0.00 dB (p 2.1e-01)   20-90 Hz +0.13 dB (p 6.6e-02)
+  tau=12  rate_E  34.7 rate_I  13.0   20-30 Hz +0.33 dB (p 1.8e-02)   30-45 Hz +0.12 dB (p 2.0e-01)   45-90 Hz +0.01 dB (p 2.3e-01)   20-90 Hz +0.14 dB (p 6.0e-02)
+  tau=16  rate_E  34.7 rate_I  10.2   20-30 Hz +0.29 dB (p 1.7e-02)   30-45 Hz +0.15 dB (p 1.9e-01)   45-90 Hz -0.00 dB (p 2.1e-01)   20-90 Hz +0.14 dB (p 7.2e-02)
+  tau=24  rate_E  34.7 rate_I   7.4   20-30 Hz +0.26 dB (p 2.4e-02)   30-45 Hz +0.14 dB (p 2.0e-01)   45-90 Hz +0.02 dB (p 1.9e-01)   20-90 Hz +0.14 dB (p 6.4e-02)
+
+[ei_poisson_noie]  null = shift_theta   not reproducing PREREG3: n/a
+  tau= 2  rate_E  34.7 rate_I  55.2   20-30 Hz +0.30 dB (p 1.7e-02)   30-45 Hz +0.13 dB (p 1.8e-01)   45-90 Hz +0.02 dB (p 1.6e-01)   20-90 Hz +0.16 dB (p 5.3e-02)
+  tau= 3  rate_E  34.7 rate_I  40.2   20-30 Hz +0.27 dB (p 2.4e-02)   30-45 Hz +0.12 dB (p 1.8e-01)   45-90 Hz +0.01 dB (p 2.0e-01)   20-90 Hz +0.16 dB (p 6.3e-02)
+  tau= 4  rate_E  34.7 rate_I  32.0   20-30 Hz +0.29 dB (p 2.0e-02)   30-45 Hz +0.13 dB (p 2.2e-01)   45-90 Hz +0.02 dB (p 2.4e-01)   20-90 Hz +0.15 dB (p 8.8e-02)
+  tau= 6  rate_E  34.7 rate_I  23.0   20-30 Hz +0.30 dB (p 2.3e-02)   30-45 Hz +0.13 dB (p 2.0e-01)   45-90 Hz +0.05 dB (p 1.7e-01)   20-90 Hz +0.17 dB (p 5.5e-02)
+  tau= 8  rate_E  34.7 rate_I  18.1   20-30 Hz +0.30 dB (p 2.2e-02)   30-45 Hz +0.12 dB (p 1.8e-01)   45-90 Hz +0.03 dB (p 1.6e-01)   20-90 Hz +0.16 dB (p 4.4e-02)
+  tau=12  rate_E  34.7 rate_I  13.0   20-30 Hz +0.31 dB (p 1.4e-02)   30-45 Hz +0.13 dB (p 2.1e-01)   45-90 Hz +0.01 dB (p 2.0e-01)   20-90 Hz +0.15 dB (p 6.6e-02)
+  tau=16  rate_E  34.7 rate_I  10.2   20-30 Hz +0.30 dB (p 2.4e-02)   30-45 Hz +0.12 dB (p 2.4e-01)   45-90 Hz +0.01 dB (p 2.1e-01)   20-90 Hz +0.13 dB (p 7.1e-02)
+  tau=24  rate_E  34.7 rate_I   7.4   20-30 Hz +0.30 dB (p 1.7e-02)   30-45 Hz +0.13 dB (p 2.2e-01)   45-90 Hz +0.02 dB (p 1.9e-01)   20-90 Hz +0.15 dB (p 6.5e-02)
+
+[ei_poisson_noee]  null = shift   not reproducing PREREG3: n/a
+  tau= 2  rate_E   8.5 rate_I  55.2   20-30 Hz +1.02 dB (p 9.8e-08)   30-45 Hz +0.82 dB (p 1.0e-05)   45-90 Hz +0.83 dB (p 6.1e-11)   20-90 Hz +0.84 dB (p 6.1e-11)
+  tau= 3  rate_E   7.0 rate_I  40.2   20-30 Hz +1.47 dB (p 1.0e-09)   30-45 Hz +1.31 dB (p 6.1e-11)   45-90 Hz +1.28 dB (p 6.1e-11)   20-90 Hz +1.34 dB (p 6.1e-11)
+  tau= 4  rate_E   6.1 rate_I  32.0   20-30 Hz +1.93 dB (p 6.1e-11)   30-45 Hz +1.47 dB (p 6.1e-11)   45-90 Hz +1.16 dB (p 6.1e-11)   20-90 Hz +1.31 dB (p 6.1e-11)
+  tau= 6  rate_E   5.1 rate_I  23.0   20-30 Hz +2.61 dB (p 6.1e-11)   30-45 Hz +1.57 dB (p 3.6e-10)   45-90 Hz +0.94 dB (p 6.1e-11)   20-90 Hz +1.24 dB (p 6.1e-11)
+  tau= 8  rate_E   4.5 rate_I  18.1   20-30 Hz +2.77 dB (p 6.1e-11)   30-45 Hz +1.45 dB (p 1.2e-10)   45-90 Hz +0.66 dB (p 3.0e-10)   20-90 Hz +1.25 dB (p 6.1e-11)
+  tau=12  rate_E   3.9 rate_I  13.0   20-30 Hz +2.43 dB (p 6.1e-11)   30-45 Hz +1.62 dB (p 6.1e-11)   45-90 Hz +0.37 dB (p 4.3e-05)   20-90 Hz +1.03 dB (p 6.1e-11)
+  tau=16  rate_E   3.6 rate_I  10.2   20-30 Hz +2.20 dB (p 6.1e-11)   30-45 Hz +1.39 dB (p 6.5e-10)   45-90 Hz +0.38 dB (p 2.7e-05)   20-90 Hz +0.90 dB (p 6.1e-11)
+  tau=24  rate_E   3.2 rate_I   7.4   20-30 Hz +1.77 dB (p 6.1e-11)   30-45 Hz +0.71 dB (p 1.9e-07)   45-90 Hz +0.04 dB (p 1.2e-01)   20-90 Hz +0.62 dB (p 3.3e-09)
+
+[ei_poisson_noee]  null = shift_theta   not reproducing PREREG3: n/a
+  tau= 2  rate_E   8.5 rate_I  55.2   20-30 Hz +1.02 dB (p 1.5e-08)   30-45 Hz +0.85 dB (p 1.3e-05)   45-90 Hz +0.84 dB (p 6.1e-11)   20-90 Hz +0.84 dB (p 6.1e-11)
+  tau= 3  rate_E   7.0 rate_I  40.2   20-30 Hz +1.46 dB (p 4.3e-10)   30-45 Hz +1.32 dB (p 3.4e-10)   45-90 Hz +1.28 dB (p 6.1e-11)   20-90 Hz +1.34 dB (p 6.1e-11)
+  tau= 4  rate_E   6.1 rate_I  32.0   20-30 Hz +1.89 dB (p 6.1e-11)   30-45 Hz +1.48 dB (p 6.1e-11)   45-90 Hz +1.17 dB (p 6.1e-11)   20-90 Hz +1.31 dB (p 6.1e-11)
+  tau= 6  rate_E   5.1 rate_I  23.0   20-30 Hz +2.58 dB (p 1.8e-10)   30-45 Hz +1.60 dB (p 8.0e-10)   45-90 Hz +0.96 dB (p 6.1e-11)   20-90 Hz +1.22 dB (p 6.1e-11)
+  tau= 8  rate_E   4.5 rate_I  18.1   20-30 Hz +2.72 dB (p 6.1e-11)   30-45 Hz +1.45 dB (p 6.1e-11)   45-90 Hz +0.68 dB (p 1.1e-09)   20-90 Hz +1.26 dB (p 6.1e-11)
+  tau=12  rate_E   3.9 rate_I  13.0   20-30 Hz +2.45 dB (p 6.1e-11)   30-45 Hz +1.59 dB (p 6.1e-11)   45-90 Hz +0.37 dB (p 5.1e-05)   20-90 Hz +1.02 dB (p 6.1e-11)
+  tau=16  rate_E   3.6 rate_I  10.2   20-30 Hz +2.22 dB (p 6.1e-11)   30-45 Hz +1.37 dB (p 7.2e-10)   45-90 Hz +0.37 dB (p 3.2e-05)   20-90 Hz +0.90 dB (p 6.1e-11)
+  tau=24  rate_E   3.2 rate_I   7.4   20-30 Hz +1.77 dB (p 6.1e-11)   30-45 Hz +0.72 dB (p 3.2e-07)   45-90 Hz +0.04 dB (p 1.6e-01)   20-90 Hz +0.62 dB (p 3.4e-09)
+
+[ei_poisson_noie_noee]  null = shift   not reproducing PREREG3: n/a
+  tau= 2  rate_E  32.9 rate_I  55.2   20-30 Hz -0.03 dB (p 7.7e-01)   30-45 Hz -0.03 dB (p 3.3e-01)   45-90 Hz -0.04 dB (p 3.3e-01)   20-90 Hz +0.07 dB (p 3.3e-01)
+  tau= 3  rate_E  32.9 rate_I  40.2   20-30 Hz -0.04 dB (p 8.1e-01)   30-45 Hz -0.05 dB (p 3.3e-01)   45-90 Hz -0.01 dB (p 2.8e-01)   20-90 Hz +0.09 dB (p 3.0e-01)
+  tau= 4  rate_E  32.9 rate_I  32.0   20-30 Hz -0.03 dB (p 8.2e-01)   30-45 Hz -0.05 dB (p 3.3e-01)   45-90 Hz -0.02 dB (p 3.1e-01)   20-90 Hz +0.08 dB (p 3.1e-01)
+  tau= 6  rate_E  32.9 rate_I  23.0   20-30 Hz -0.02 dB (p 7.7e-01)   30-45 Hz -0.03 dB (p 3.2e-01)   45-90 Hz -0.04 dB (p 2.9e-01)   20-90 Hz +0.07 dB (p 3.1e-01)
+  tau= 8  rate_E  32.9 rate_I  18.1   20-30 Hz +0.01 dB (p 7.6e-01)   30-45 Hz -0.03 dB (p 3.3e-01)   45-90 Hz -0.02 dB (p 2.5e-01)   20-90 Hz +0.08 dB (p 2.5e-01)
+  tau=12  rate_E  32.9 rate_I  13.0   20-30 Hz -0.02 dB (p 7.7e-01)   30-45 Hz -0.05 dB (p 3.4e-01)   45-90 Hz -0.03 dB (p 2.9e-01)   20-90 Hz +0.08 dB (p 3.5e-01)
+  tau=16  rate_E  32.9 rate_I  10.2   20-30 Hz -0.02 dB (p 7.9e-01)   30-45 Hz -0.04 dB (p 3.4e-01)   45-90 Hz -0.03 dB (p 2.9e-01)   20-90 Hz +0.07 dB (p 3.1e-01)
+  tau=24  rate_E  32.9 rate_I   7.4   20-30 Hz +0.01 dB (p 8.1e-01)   30-45 Hz +0.01 dB (p 3.1e-01)   45-90 Hz -0.02 dB (p 2.9e-01)   20-90 Hz +0.08 dB (p 3.1e-01)
+
+[ei_poisson_noie_noee]  null = shift_theta   not reproducing PREREG3: n/a
+  tau= 2  rate_E  32.9 rate_I  55.2   20-30 Hz -0.00 dB (p 7.6e-01)   30-45 Hz -0.03 dB (p 3.8e-01)   45-90 Hz -0.03 dB (p 2.9e-01)   20-90 Hz +0.08 dB (p 3.4e-01)
+  tau= 3  rate_E  32.9 rate_I  40.2   20-30 Hz -0.02 dB (p 7.7e-01)   30-45 Hz -0.04 dB (p 3.4e-01)   45-90 Hz -0.02 dB (p 2.8e-01)   20-90 Hz +0.09 dB (p 3.2e-01)
+  tau= 4  rate_E  32.9 rate_I  32.0   20-30 Hz -0.00 dB (p 7.6e-01)   30-45 Hz -0.06 dB (p 3.6e-01)   45-90 Hz -0.02 dB (p 3.1e-01)   20-90 Hz +0.08 dB (p 3.0e-01)
+  tau= 6  rate_E  32.9 rate_I  23.0   20-30 Hz -0.02 dB (p 7.6e-01)   30-45 Hz -0.05 dB (p 3.5e-01)   45-90 Hz -0.03 dB (p 3.1e-01)   20-90 Hz +0.07 dB (p 3.1e-01)
+  tau= 8  rate_E  32.9 rate_I  18.1   20-30 Hz -0.03 dB (p 8.0e-01)   30-45 Hz -0.03 dB (p 3.9e-01)   45-90 Hz -0.03 dB (p 2.9e-01)   20-90 Hz +0.07 dB (p 3.1e-01)
+  tau=12  rate_E  32.9 rate_I  13.0   20-30 Hz -0.00 dB (p 7.4e-01)   30-45 Hz +0.01 dB (p 3.5e-01)   45-90 Hz -0.01 dB (p 2.5e-01)   20-90 Hz +0.09 dB (p 2.8e-01)
+  tau=16  rate_E  32.9 rate_I  10.2   20-30 Hz +0.01 dB (p 7.6e-01)   30-45 Hz -0.02 dB (p 3.4e-01)   45-90 Hz -0.02 dB (p 3.1e-01)   20-90 Hz +0.09 dB (p 2.8e-01)
+  tau=24  rate_E  32.9 rate_I   7.4   20-30 Hz -0.02 dB (p 7.9e-01)   30-45 Hz -0.03 dB (p 3.3e-01)   45-90 Hz -0.04 dB (p 3.4e-01)   20-90 Hz +0.08 dB (p 3.1e-01)
+

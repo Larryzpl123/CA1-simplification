@@ -1,0 +1,127 @@
+==============================================================================
+VERSION FINGERPRINT  —  these must match on every machine
+==============================================================================
+  spectral_null.py       sha256[:12] = 5a50478f81c8
+  ca1_v2.py              sha256[:12] = 817b29fbb9b6
+  artifact_demo.py       sha256[:12] = 3a4732283381
+  ping_scaling_test.py   sha256[:12] = b2f43bf04529
+  v1_diagnosis.py        sha256[:12] = 568c312de2b8
+  --------------------------------------------------------------------------
+  brian2                 = 2.10.1
+  numpy                  = 2.5.1
+  scipy                  = 1.18.0
+  matplotlib             = 3.11.0
+  python                 = 3.13.18
+  rate binning           = 1 ms
+  nperseg                = 8192
+  freq resolution df     = 0.122 Hz
+  recording              = 21 s (minus 1 s transient)
+  comb notch             = ON (drive harmonics excised before max)
+  harmonic screen blocks = 6% of the gamma band
+  N_surr                 = 2000
+==============================================================================
+
+============================================================================================
+CA1 v2 — the corrected study
+============================================================================================
+per-type connectivity: p_ee=0.02 p_ei=0.2 p_ie=0.25 p_ii=0.2
+drives (separately named): pyr=190. pA | int_LIF=120. pA | int_HH=240. pA
+surrogates per test: 2000 (jitter) | network seeds: [100, 101, 102, 103, 104]
+
+============================================================================================
+POSITIVE CONTROL — calibration of W_IE by theta recovery
+============================================================================================
+  Sweep the inhibitory weight. Keep the range where the pipeline still
+  recovers the 6 Hz theta that IS IN THE INPUT. This never looks at gamma.
+
+     W_IE    rate_E    theta p   theta recovered in
+  ----------------------------------------------------
+     3 nS      9.5 Hz      0.000               100%
+     6 nS      6.0 Hz      0.000               100% (adopted)
+    10 nS      4.5 Hz      0.000               100%
+    20 nS      3.2 Hz      0.000               100%
+
+  Theta is recovered in 100% of seeds at 4 of 4 weights.
+  => The control PASSES: the pipeline can see a rhythm that is known to
+     be present, at every weight tested. It therefore has the power to
+     say something about a rhythm that might not be.
+
+     It does NOT discriminate among these weights, and no claim that it
+     does should be made. W_IE = 6 nS is adopted because it yields a
+     pyramidal rate of ~6 Hz, which is the physiological target. The
+     choice is made on the rate column, not on the theta column.
+
+--------------------------------------------------------------------------------------------
+PRE-FLIGHT (the two assertions v1 lacked)
+--------------------------------------------------------------------------------------------
+  LIF baseline
+    connectivity self-check:
+      E->E:    130 synapses | mean in-degree   1.62
+      E->I:    327 synapses | mean in-degree  16.35
+      I->E:    416 synapses | mean in-degree   5.20
+      I->I:     73 synapses | mean in-degree   3.65
+    firing self-check:
+      pyramidal:   6.20 Hz
+      interneuron:  32.25 Hz
+
+  Sparsified -30% (uncompensated)
+    connectivity self-check:
+      E->E:    130 synapses | mean in-degree   1.62
+      E->I:    327 synapses | mean in-degree  16.35
+      I->E:    291 synapses | mean in-degree   3.64
+      I->I:     73 synapses | mean in-degree   3.65
+    firing self-check:
+      pyramidal:   8.75 Hz
+      interneuron:  43.01 Hz
+
+  Sparsified -30% (drive-matched)
+    connectivity self-check:
+      E->E:    130 synapses | mean in-degree   1.62
+      E->I:    327 synapses | mean in-degree  16.35
+      I->E:    291 synapses | mean in-degree   3.64
+      I->I:     73 synapses | mean in-degree   3.65
+    firing self-check:
+      pyramidal:   7.36 Hz
+      interneuron:  37.73 Hz
+
+  Hybrid (HH interneurons)
+    connectivity self-check:
+      E->E:    130 synapses | mean in-degree   1.62
+      E->I:    327 synapses | mean in-degree  16.35
+      I->E:    416 synapses | mean in-degree   5.20
+      I->I:     73 synapses | mean in-degree   3.65
+    firing self-check:
+      pyramidal:   2.89 Hz
+      interneuron:  42.64 Hz
+
+  Scaled 4x (drive-matched)
+    connectivity self-check:
+      E->E:   2123 synapses | mean in-degree   6.63
+      E->I:   5161 synapses | mean in-degree  64.51
+      I->E:   6497 synapses | mean in-degree  20.30
+      I->I:   1210 synapses | mean in-degree  15.12
+    firing self-check:
+      pyramidal:   5.34 Hz
+      interneuron:  26.34 Hz
+
+--------------------------------------------------------------------------------------------
+RESULTS — rhythms tested against a surrogate null, NOT raw dB
+--------------------------------------------------------------------------------------------
+condition                    rate_E rate_I cost(s)  theta p  gamma p gamma dB null dB  verdict
+----------------------------------------------------------------------------------------------
+LIF baseline                    6.5   34.3    13.1    0.000    0.011     8.51    6.68  GAMMA | THETA
+Sparsified -30% (uncompensated)    8.8   43.2    12.8    0.000    0.073     7.64    6.67  no gamma | THETA
+Sparsified -30% (drive-matched)    7.4   37.8    13.0    0.000    0.133     7.55    6.65  no gamma | THETA
+Hybrid (HH interneurons)        3.0   42.2    29.8    0.000    0.103     7.45    6.54  no gamma | THETA
+Scaled 4x (drive-matched)       5.6   26.3    15.0    0.000    0.001     9.51    6.83  GAMMA | THETA
+
+============================================================================================
+READ THIS BEFORE WRITING ANYTHING
+============================================================================================
+  The null of the prominence statistic is ~6.7 dB.
+  Any 'prominence' at or below that number is NOT evidence of a rhythm —
+  it is the statistic measuring its own bias. v1 reported theta at 6.6-7.5 dB.
+
+  Gamma survives the null in at least one condition. Report the p, not the dB,
+  and check that its peak frequency scales with tau_GABA before calling it PING.
+============================================================================================
